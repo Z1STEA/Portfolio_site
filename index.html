@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090b10">
-  <meta name="description" content="Wei Han — UI/UX designer shaping expressive, human-centered digital experiences.">
+  <meta name="description" content="Wei Han — a design-led full-stack developer focused on thoughtful UI/UX, with a growing interest in backend development.">
   <title>Teo Wei Han® — Interface Explorer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,43 +27,86 @@
 
 
   <div class="grain" aria-hidden="true"></div>
-  <header class="topbar">
+  <header class="topbar" id="siteNav">
     <a class="wordmark" href="#top" aria-label="Wei Han home">
       <span class="brand-mark">W<span>✳</span></span>
-      <span>TEO WEI HAN<small>DESIGNER / THINKER / MAKER</small></span>
+      <span class="wordmark-name">TEO WEI HAN <span class="chinese-name">陈伟涵</span><small>DESIGN-LED DEVELOPER / THINKER / MAKER</small></span>
     </a>
     <div class="system-status"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</div>
     <button class="mobile-menu" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
     <nav class="nav-links" id="navLinks">
       <a href="#work">WORK <span>01</span></a>
       <a href="#game-dev">GAME DEV <span>02</span></a>
-      <a href="#approach">PROCESS <span>03</span></a>
-      <a href="#about">ABOUT <span>04</span></a>
-      <a href="#background">BACKGROUND <span>05</span></a>
+      <a href="#past-designs">PAST DESIGNS <span>03</span></a>
+      <a href="#approach">PROCESS <span>04</span></a>
+      <a href="#about">ABOUT <span>05</span></a>
+      <a href="#background">BACKGROUND <span>06</span></a>
       <a class="nav-contact" href="#contact">LET'S TALK ↗</a>
     </nav>
   </header>
 
   <main id="top">
-    <section class="hero section-wrap">
-      <div class="hero-topline">
-        <span><span class="tiny-cross">✳</span>UI/UX DESIGNER</span>
-        <span class="mono">SINGAPORE · <span id="year"></span></span>
-      </div>
-      <div class="hero-layout">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span> DESIGN THAT MAKES EVERYDAY TASKS EASIER.</div>
-          <h1>I MAKE<br><span class="outline-text">DIGITAL</span><br><span class="accent-text">FEEL ALIVE<span class="period">.</span></span></h1>
-          <p class="hero-description">I’m Teo<span class="accent-text"> Wei Han</span>, a UI/UX designer who enjoys making digital products easier to use. I like understanding what people need, working through problems and turning ideas into clear, thoughtful interfaces.</p>
-          <div class="hero-actions">
-            <a class="primary-button" href="#work">EXPLORE SELECTED WORK <span>↘</span></a>
+    <section class="hero cinematic-intro" id="intro">
+      <div class="intro-scroll-track">
+        <div class="intro-sticky-scene">
+          <div class="intro-ambient-word" data-intro-layer="ambient" aria-hidden="true">DESIGN<br>BUILD<br>MAKE</div>
+          <div class="intro-orbit intro-orbit-one" aria-hidden="true"></div>
+          <div class="intro-orbit intro-orbit-two" aria-hidden="true"></div>
+
+          <div class="hero-topline intro-topline">
+            <span><span class="tiny-cross">✳</span>UI/UX DESIGN · FULL-STACK DEVELOPMENT</span>
+            <span class="mono">SINGAPORE · <span id="year"></span></span>
           </div>
-          <div class="hero-footnote"><span class="scroll-indicator"><span></span></span> SCROLL TO EXPLORE</div>
+
+          <div class="hero-layout intro-layout">
+            <div class="hero-copy" data-intro-layer="copy">
+              <div class="eyebrow"><span class="eyebrow-line"></span> A LITTLE ABOUT THE PERSON BEHIND THE WORK.</div>
+              <h1>I MAKE<br><span class="outline-text">DIGITAL</span><br><span class="accent-text">FEEL ALIVE<span class="period">.</span></span></h1>
+              <p class="hero-description" data-intro-layer="bio">I’m Teo<span class="accent-text"> Wei Han</span> — a design-led full-stack developer with a strong interest in UI/UX and creating digital experiences that feel clear and intuitive. Design is where I’m strongest, but I also enjoy bringing ideas to life through code, exploring both frontend and backend development.</p>
+              <div class="hero-actions" data-intro-layer="actions">
+                <a class="primary-button" href="#work">EXPLORE SELECTED WORK <span>↘</span></a>
+              </div>
+              <div class="hero-footnote intro-scroll-cue"><span class="scroll-indicator"><span></span></span> KEEP SCROLLING TO MEET ME</div>
+            </div>
+
+            <aside class="hero-portrait-wrap" data-intro-layer="portrait" aria-label="Portrait of Wei Han">
+              <div class="portrait-frame">
+                <img class="hero-portrait" src="assets/wei-han-portrait.png" alt="Portrait of Wei Han">
+              </div>
+            </aside>
+          </div>
+
+          <section class="intro-story-stage" data-intro-layer="story" aria-label="What I work on">
+            <div class="story-stage-top mono">
+              <span>01 / WHAT I BRING TO A PROJECT</span>
+              <span>DESIGN · BUILD · EXPERIMENT</span>
+            </div>
+            <div class="story-stage-heading">
+              <p class="story-kicker">A MIX OF DESIGN AND MAKING.</p>
+              <h2>FROM FIRST<br>IDEA TO <span>REAL THING.</span></h2>
+              <p class="story-intro-copy">I like exploring the full journey — understanding a problem, shaping an experience, testing an idea and turning it into something people can use.</p>
+            </div>
+            <div class="story-work-grid">
+              <article class="story-work-item">
+                <span class="story-work-number">01</span>
+                <div><h3>Interface design</h3><p>Making digital journeys clearer, more useful and easier to navigate.</p><small>RP ENROLMENT · BILLSPLITZ</small></div>
+              </article>
+              <article class="story-work-item">
+                <span class="story-work-number">02</span>
+                <div><h3>Product prototyping</h3><p>Taking an idea beyond the screen through physical trials and iteration.</p><small>PHONEPAD · 3D PRINTING</small></div>
+              </article>
+              <article class="story-work-item">
+                <span class="story-work-number">03</span>
+                <div><h3>Developer experience</h3><p>Making technical tools feel less intimidating and more approachable.</p><small>EZGIT · GITHUB WORKFLOWS</small></div>
+              </article>
+              <article class="story-work-item">
+                <span class="story-work-number">04</span>
+                <div><h3>Visual communication</h3><p>Using layout, imagery and typography to make a message land.</p><small>SG GREEN PLAN · CAMPAIGN DESIGN</small></div>
+              </article>
+            </div>
+            <div class="story-stage-bottom mono"><span>SCROLL TO SEE THE PROJECTS</span><span>02 / 02 ↓</span></div>
+          </section>
         </div>
-        <aside class="hero-portrait-wrap" aria-label="Portrait of Wei Han">
-          <img class="hero-portrait" src="assets/wei-han-portrait.png" alt="Portrait of Wei Han">
-          <span class="portrait-caption">THE PERSON BEHIND THE PIXELS</span>
-        </aside>
       </div>
     </section>
 
@@ -75,46 +118,52 @@
       <div class="project-grid">
         <button class="project-card mint" data-project="greenplan" aria-label="Open SG Green Plan case study">
           <div class="project-visual">
-            <div class="project-top"><span>PROJECT_01</span><span>2026</span></div>
+            
             <img class="project-cover-image" src="assets/sg-green-moodboard.png" alt="SG Green Plan visual moodboard">
             <span class="project-open">↗</span>
           </div>
+          <div class="project-top"><span>PROJECT_01</span><span>2026</span></div>
           <div class="project-info"><div><span class="project-type">SCHOOL PROJECT / GRAPHIC DESIGN CAMPAIGN</span><h3>SG Green Plan</h3><p>Powering Singapore forward with cleaner energy.</p></div><span class="project-index">01</span></div>
           <div class="project-tags"><span>Graphic design</span><span>Digital campaign</span><span>Typography</span></div>
         </button>
         <button class="project-card violet" data-project="rphelper" aria-label="Open RP-Helper case study">
           <div class="project-visual">
-            <div class="project-top"><span>PROJECT_02</span><span>2026</span></div>
+            
             <div class="helper-art"><div class="helper-window"><div class="window-head"><i></i><i></i><i></i><span>RP / HELPER</span></div><div class="helper-sidebar"><b>✳</b><span></span><span></span><span></span><span></span></div><div class="helper-content"><small>YOUR WORKSPACE</small><strong>What can we<br>make easier?</strong><div class="helper-task"><span>01</span><b>Quick actions</b><i>↗</i></div><div class="helper-task"><span>02</span><b>Recent activity</b><i>↗</i></div></div></div><div class="helper-orb">◈</div><div class="helper-stamp">LESS FRICTION<br>MORE FLOW</div></div>
             <span class="project-open">↗</span>
           </div>
+          <div class="project-top"><span>PROJECT_02</span><span>2026</span></div>
           <div class="project-info"><div><span class="project-type">PRODUCT CONCEPT / INTERACTION DESIGN</span><h3>RP-Helper</h3><p>Less friction. More flow.</p></div><span class="project-index">02</span></div>
           <div class="project-tags"><span>Interaction design</span><span>Design system</span><span>Usability</span></div>
         </button>
         <button class="project-card orange" data-project="lab" aria-label="Open RP Online Enrolment Redesign case study">
           <div class="project-visual">
-            <div class="project-top"><span>PROJECT_03</span><span>PERSONAL PROJECT</span></div>
+            
             <img class="project-cover-image" src="assets/rp-enrolment-redesign.png" alt="Redesigned Republic Polytechnic PET online enrolment page">
             <span class="project-open">↗</span>
           </div>
+          <div class="project-top"><span>PROJECT_03</span><span>PERSONAL PROJECT</span></div>
           <div class="project-info"><div><span class="project-type">PERSONAL PROJECT / UI/UX DESIGN</span><h3>RP Online Enrolment Redesign</h3><p>A clearer, more organised enrolment experience.</p></div><span class="project-index">03</span></div>
           <div class="project-tags"><span>UI/UX design</span><span>Web redesign</span><span>Form design</span></div>
         </button>
 <button class="project-card blue" data-project="billsplitz" aria-label="Open Billsplitz case study">
-          <div class="project-visual"><div class="project-top"><span>PROJECT_04</span><span>2026</span></div>
+          <div class="project-visual">
             <img class="project-cover-image" src="assets/billsplitz-light-mode.png" alt="Billsplitz bill-splitting calculator in light mode">
             <span class="project-open">↗</span></div>
+          <div class="project-top"><span>PROJECT_04</span><span>2026</span></div>
           <div class="project-info"><div><span class="project-type">PERSONAL PROJECT / WEB APPLICATION</span><h3>Billsplitz</h3><p>Split equally or pay for what you ordered.</p></div><span class="project-index">04</span></div>
           <div class="project-tags"><span>Web application</span><span>Bill calculator</span><span>SGD</span></div>
         </button>
 
         <button class="project-card teal" data-project="phonepad" aria-label="Open PhonePad hands-on innovation case study">
-          <div class="project-visual"><div class="project-top"><span>PROJECT_05</span><span>SILVER AWARD</span></div><img class="project-cover-image" src="assets/phonepad-concept.png" alt="PhonePad physical product concept"> <span class="project-open">↗</span></div>
+          <div class="project-visual"><img class="project-cover-image" src="assets/phonepad-concept.png" alt="PhonePad physical product concept"> <span class="project-open">↗</span></div>
+          <div class="project-top"><span>PROJECT_05</span><span>SILVER AWARD</span></div>
           <div class="project-info"><div><span class="project-type">HANDS-ON INNOVATION / TEAM PRODUCT DESIGN</span><h3>PhonePad</h3><p>Make phone distractions harder to reach, not impossible to access.</p></div><span class="project-index">05</span></div>
           <div class="project-tags"><span>Product design</span><span>Physical prototyping</span><span>Silver Award</span></div>
         </button>
         <button class="project-card violet" data-project="ezgit" aria-label="Open EZGit collaborative project case study">
-          <div class="project-visual"><div class="project-top"><span>PROJECT_06</span><span>IN DEVELOPMENT</span></div><img class="project-cover-image" src="assets/ezgit-overview.png" alt="EZGit workspace overview"> <span class="project-open">↗</span></div>
+          <div class="project-visual"><img class="project-cover-image" src="assets/ezgit-overview.png" alt="EZGit workspace overview"> <span class="project-open">↗</span></div>
+          <div class="project-top"><span>PROJECT_06</span><span>IN DEVELOPMENT</span></div>
           <div class="project-info"><div><span class="project-type">COLLABORATIVE PROJECT / DEVELOPER TOOL</span><h3>EZGit</h3><p>Learn GitHub while using a friendlier GitHub workspace.</p></div><span class="project-index">06</span></div>
           <div class="project-tags"><span>GitHub API</span><span>Git integration</span><span>Accessibility-minded UX</span></div>
         </button>
@@ -132,10 +181,10 @@
 
       <div class="game-dev-grid">
         <article class="game-dev-card">
-          <div class="game-dev-media"><img src="assets/context-non-gamejam.png" alt="Context-Non Game Jam team photo"></div>
+          <div class="game-dev-media"><img src="assets/context-non-gamejam.png" alt="Game Jam SG 2024 team photo"></div>
           <div class="game-dev-copy">
             <span class="game-dev-kicker">TEAM PROJECT / GAME JAM SG 2024</span>
-            <h3>Context-Non</h3>
+            <h3>Game Jam</h3>
             <p>My first game jam: a two-day game development hackathon. I took on the roles of Game Designer and Project Manager, helping shape the idea and coordinate the team.</p>
             <span class="game-dev-role">ROLE — GAME DESIGNER / PROJECT MANAGER</span>
             <a class="game-dev-link" href="https://z1smein.itch.io/context-non" target="_blank" rel="noopener">VIEW GAME ↗</a>
@@ -183,6 +232,18 @@
       <button class="game-dev-toggle" id="gameDevToggle" type="button" aria-expanded="false">
         VIEW MORE GAME PROJECTS <span aria-hidden="true">＋</span>
       </button>
+    </section>
+
+    <section class="past-designs-section section-wrap" id="past-designs">
+      <div class="section-heading">
+        <div>
+          <div class="section-index">03 / PAST DESIGNS</div>
+          <h2>Earlier <span class="accent-text">design explorations.</span></h2>
+        </div>
+        <p>A look back at some of my earlier interface work — from my first UI/UX project in Adobe XD to smaller experiments that helped me explore layout and interaction.</p>
+      </div>
+
+      <div class="past-designs-grid">
       <article class="early-ui-concept adobe-xd-concept">
         <div class="early-ui-image"><img src="assets/adobe-xd-first-uiux-design.png" alt="First UI/UX design created in Adobe XD, showing six lost-item reporting and student support dashboard screens"></div>
         <div>
@@ -198,16 +259,17 @@
         <div><span class="game-dev-kicker">EARLY UI/UX EXPLORATION</span><h3>H2...oh — Interface Concept</h3><p>An early interface design concept exploring the layout and visual direction for a game menu. A snapshot of my first steps into UI/UX design.</p></div>
       </div>
 
+      </div>
       <div class="work-bottom">
-        <span>GAME JAMS / PERSONAL PROJECTS</span>
-        <span>BUILT TO PLAY ✳</span>
+        <span>EARLY UI/UX / INTERFACE EXPLORATIONS</span>
+        <span>PART OF THE PROCESS ✳</span>
       </div>
     </section>
 
 
     <section class="approach-section" id="approach">
       <div class="section-wrap approach-inner">
-        <div class="section-index">03 / HOW I THINK</div>
+        <div class="section-index">04 / HOW I THINK</div>
         <div class="approach-title compact-approach-title">
           <h2>How I approach<br><span class="accent-text">a project.</span></h2>
         </div>
@@ -244,8 +306,8 @@
     <section class="about-section section-wrap" id="about">
       <div class="section-index">04 / A LITTLE ABOUT ME</div>
       <div class="about-layout"><div class="about-big"><span class="about-star">✳</span><h2>Curious<br>about how things<br><span class="accent-text">work.</span></h2></div>
-        <div class="about-copy"><div class="about-card"><span class="mono">A LITTLE ABOUT HOW I WORK ↘</span><p>I enjoy both the visual and practical sides of design. I like exploring different ideas, figuring out why something feels confusing and finding ways to make it clearer.</p><p>I’m still learning with every project, and I try to bring that curiosity into the things I make.</p></div>
-          <div class="skill-block"><span class="mono">CURRENT TOOLKIT</span><div class="skill-list"><span>✳ FIGMA</span><span>▧ PROTOTYPING</span><span>⌘ DESIGN SYSTEMS</span><span>▦ WIREFRAMING</span><span>◎ USABILITY</span><span>ϟ INTERACTION</span></div></div>
+        <div class="about-copy"><div class="about-card"><span class="mono">DESIGN-LED, BUT NOT DESIGN-ONLY ↘</span><p>I’m a full-stack developer who leans strongly towards design. I enjoy shaping interfaces, planning user journeys and making digital products feel clear, thoughtful and easy to use. Visual design and UI/UX are my strongest areas, and I pay close attention to how people experience what I build.</p><p>But I don’t want to stop at the interface. I also enjoy getting into the code and understanding how things work behind the scenes. EZGit, a side project I’m building with a friend, reflects that side of me: alongside its interface, I’ve worked with Git workflows, GitHub API integration and the functionality that makes the app useful. I’m continuing to strengthen my backend skills so I can take more ideas from design through to implementation.</p></div>
+          <div class="skill-block"><span class="mono">CURRENT TOOLKIT</span><div class="skill-list"><span>✳ UI/UX DESIGN</span><span>▧ FIGMA</span><span>⌘ PROTOTYPING</span><span>▦ FRONTEND</span><span>◎ GIT / GITHUB</span><span>ϟ BACKEND DEVELOPMENT</span></div></div>
           <div class="about-note"><span class="note-star">✳</span><span>LEARNING AS I GO.<br>MAKING THINGS ALONG THE WAY.</span></div>
           <a class="resume-download" href="assets/Wei-Han-Resume.pdf" download="Wei-Han-Resume.pdf">
             <span class="resume-download-icon">↓</span>
@@ -312,13 +374,51 @@
           <div><strong>NPCC</strong><span>Staff Sergeant</span></div>
         </div>
       </div>
+
+      <div class="profile-volunteering">
+        <div class="profile-subhead"><span>04</span><h3>COMMUNITY INVOLVEMENT</h3></div>
+        <article class="volunteer-entry">
+          <div class="volunteer-copy">
+            <div class="profile-entry-top">
+              <h4>Hao Ren Hao Shi <span class="volunteer-chinese">(好人好事)</span></h4>
+              <span>COMMUNITY VOLUNTEERING</span>
+            </div>
+            <p class="profile-role">Community Volunteer / Multiple occasions</p>
+            <p>I volunteered in community activities supporting elderly residents. My contributions included helping to carry heavy food supplies to residents’ homes, packing food bags for distribution and assisting with event logistics.</p>
+            <div class="volunteer-tags">
+              <span>Community support</span><span>Food packing</span><span>Home delivery assistance</span><span>Event logistics</span><span>Teamwork</span>
+            </div>
+          </div>
+          <div class="volunteer-gallery" aria-label="Hao Ren Hao Shi volunteering photos and video">
+            <figure class="volunteer-photo volunteer-photo-wide">
+              <img src="assets/hao-ren-hao-shi-volunteering-01.png" alt="Group photo from a Hao Ren Hao Shi volunteering occasion">
+              <figcaption>Community volunteering</figcaption>
+            </figure>
+            <figure class="volunteer-photo">
+              <img src="assets/hao-ren-hao-shi-volunteering-02.png" alt="Volunteers gathered after a Hao Ren Hao Shi community activity">
+              <figcaption>Working together</figcaption>
+            </figure>
+            <figure class="volunteer-photo">
+              <img src="assets/hao-ren-hao-shi-volunteering-03.png" alt="Volunteer group photo with community organisers">
+              <figcaption>Community involvement</figcaption>
+            </figure>
+            <figure class="volunteer-photo volunteer-video">
+              <video controls preload="metadata" playsinline poster="assets/hao-ren-hao-shi-volunteering-03.png">
+                <source src="assets/hao-ren-hao-shi-volunteering-video.mp4" type="video/mp4">
+                Your browser does not support the video element.
+              </video>
+              <figcaption>Volunteering moments</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section class="contact-section" id="contact"><div class="section-wrap contact-inner">
       <div class="contact-top"><span class="section-index">06 / YOUR TURN</span><span class="mono">LET’S TALK ABOUT WHAT YOU’RE WORKING ON</span></div>
       <h2>Let's make<br><span class="outline-text">something</span><br><span class="accent-text">matter.</span></h2>
       <div class="contact-bottom"><p>Have a project in mind, want to collaborate or just want to say hello? Feel free to get in touch.</p><button class="contact-button" id="copyEmail">COPY MY EMAIL <span>↗</span></button></div>
-      <div class="footer-line"><a href="#top" class="footer-logo">W<span>✳</span> / WEI HAN</a><span>DESIGNED BY WEI HAN · UI/UX PORTFOLIO</span><div class="socials"><a href="https://github.com/Z1STEA" target="_blank" rel="noreferrer" aria-label="GitHub">GtHb</a><a href="https://www.linkedin.com/in/teo-wei-han-3a6594288/" target="_blank" rel="noreferrer" aria-label="LinkedIn">LkIn</a></div></div>
+      <div class="footer-line"><a href="#top" class="footer-logo">W<span>✳</span> / WEI HAN · 陈伟涵</a><span>DESIGNED & BUILT BY WEI HAN · DESIGN-LED DEVELOPMENT</span><div class="socials"><a href="https://github.com/Z1STEA" target="_blank" rel="noreferrer" aria-label="GitHub">GtHb</a><a href="https://www.linkedin.com/in/teo-wei-han-3a6594288/" target="_blank" rel="noreferrer" aria-label="LinkedIn">LkIn</a></div></div>
     </div></section>
   </main>
 
@@ -327,27 +427,39 @@
     <div class="chapter-rail-track" aria-hidden="true"><span id="chapterRailFill"></span></div>
     <a href="#work" data-chapter="work" aria-label="01 Selected work" aria-current="location"><i>01</i><span>WORK</span></a>
     <a href="#game-dev" data-chapter="game-dev" aria-label="02 Game development"><i>02</i><span>GAME DEV</span></a>
-    <a href="#approach" data-chapter="approach" aria-label="03 Design process"><i>03</i><span>PROCESS</span></a>
-    <a href="#about" data-chapter="about" aria-label="04 About"><i>04</i><span>ABOUT</span></a>
-    <a href="#background" data-chapter="background" aria-label="05 Background"><i>05</i><span>BACKGROUND</span></a>
-    <a href="#contact" data-chapter="contact" aria-label="06 Contact"><i>06</i><span>CONTACT</span></a>
+    <a href="#past-designs" data-chapter="past-designs" aria-label="03 Past designs"><i>03</i><span>PAST DESIGNS</span></a>
+    <a href="#approach" data-chapter="approach" aria-label="04 Design process"><i>04</i><span>PROCESS</span></a>
+    <a href="#about" data-chapter="about" aria-label="05 About"><i>05</i><span>ABOUT</span></a>
+    <a href="#background" data-chapter="background" aria-label="06 Background"><i>06</i><span>BACKGROUND</span></a>
+    <a href="#contact" data-chapter="contact" aria-label="07 Contact"><i>07</i><span>CONTACT</span></a>
     <span class="chapter-rail-current" id="chapterRailCurrent" aria-live="polite">01 / WORK</span>
   </nav>
   <a class="back-to-top" href="#top" aria-label="Back to top">↑ <span>BACK TO TOP</span></a>
 
-  <!-- Responsive screen-size Easter eggs: decorative side panels for wide displays. -->
-  <aside class="screen-easter-egg screen-easter-egg-left" aria-label="Screen-size Easter egg">
-    <span class="easter-egg-kicker">DISPLAY DETECTED</span>
-    <strong class="easter-egg-resolution" id="screenResolution">YOUR SCREEN</strong>
-    <span class="easter-egg-message" id="screenMessage">Nice amount of pixels.</span>
-    <div class="easter-egg-art" aria-hidden="true"><span>✳</span><i></i><b></b></div>
-    <span class="easter-egg-foot">A LITTLE EXTRA SPACE<br>FOR A LITTLE EXTRA FUN.</span>
+  <!-- Static resolution Easter egg. It sits in the page, not fixed to the viewport. -->
+  <aside class="screen-easter-egg screen-easter-egg-left" aria-label="Display resolution guide">
+    <span class="easter-egg-kicker">A LITTLE SCREEN CHECK</span>
+    <div class="resolution-outline-list" id="resolutionOutline">
+      <div class="resolution-outline" data-resolution="1080">
+        <span class="resolution-frame frame-1080" aria-hidden="true"></span>
+        <span class="resolution-label">1080P</span>
+      </div>
+      <div class="resolution-outline" data-resolution="1440">
+        <span class="resolution-frame frame-1440" aria-hidden="true"></span>
+        <span class="resolution-label">1440P</span>
+      </div>
+      <div class="resolution-outline" data-resolution="2160">
+        <span class="resolution-frame frame-4k" aria-hidden="true"></span>
+        <span class="resolution-label">4K</span>
+      </div>
+    </div>
+    <span class="easter-egg-message" id="screenMessage">A classic. Your eyes and this layout thank you.</span>
+    <span class="easter-egg-foot">NO ANIMATION. JUST PIXELS.</span>
   </aside>
   <aside class="screen-easter-egg screen-easter-egg-right" aria-hidden="true">
-    <span class="easter-egg-side-index">WH / 2026</span>
-    <div class="easter-egg-orbit"><span>W</span><i></i><b></b></div>
-    <span class="easter-egg-side-note" id="screenSideNote">YOU FOUND THE MARGINS.</span>
-    <span class="easter-egg-coordinate">01° 21′ N<br>103° 49′ E</span>
+    <span class="easter-egg-side-index">WH / DISPLAY NOTES</span>
+    <span class="easter-egg-side-note" id="screenSideNote">MORE ROOM, SAME GOOD IDEAS.</span>
+    <span class="easter-egg-coordinate">1920 × 1080<br>2560 × 1440<br>3840 × 2160</span>
   </aside>
 
   <div class="modal-backdrop" id="modalBackdrop" hidden>

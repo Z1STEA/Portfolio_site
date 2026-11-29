@@ -57,6 +57,7 @@ const projects = {
   },
   billsplitz: {
     id: '04', name: 'Billsplitz', type: 'PERSONAL PROJECT / WEB APPLICATION',
+    repository: 'https://github.com/Z1STEA/BillSplitz',
     tagline: 'Good food. Easy splits.',
     desc: 'Billsplitz is a personal web application designed to make splitting restaurant bills easier. It supports both equal splitting and splitting by person, so each diner can pay according to what they ordered.',
     outcome: 'The calculator supports Singapore Dollars, GST (9%), service charge (10%), nett-price handling and optional tips. Users can add or remove people, enter each person’s food amount, see automatically calculated totals, switch between light and dark themes, reset the calculator and copy a split summary. The interface is designed to make the bill easier to understand before everyone pays.',
@@ -104,6 +105,7 @@ const projects = {
   ezgit: {
     id: '06',
     name: 'EZGit',
+    repository: 'https://github.com/Z1STEA/EZgit',
     type: 'COLLABORATIVE PROJECT / DEVELOPER TOOL',
     tagline: 'GitHub, made easier — one small idea at a time.',
     desc: 'EZGit is a collaborative project developed with a friend. We felt that GitHub could be intimidating for beginners, and that its learning experience was not always welcoming to people with ADHD or dyslexia. We wanted to create a calmer, more approachable environment where people can learn what GitHub features do while also using the application to manage their own projects.',
@@ -207,6 +209,38 @@ function openProject(key) {
     modalTags.innerHTML = project.tags.map(tag =>
       `<span>${tag}</span>`
     ).join('');
+  }
+
+  let repositoryLink = $('#modalRepositoryLink');
+
+  if (project.repository) {
+    if (!repositoryLink) {
+      repositoryLink = document.createElement('a');
+      repositoryLink.id = 'modalRepositoryLink';
+      repositoryLink.className = 'modal-repository-link modal-wide';
+      repositoryLink.target = '_blank';
+      repositoryLink.rel = 'noopener noreferrer';
+      repositoryLink.innerHTML = '<span>VIEW SOURCE ON GITHUB</span><span aria-hidden="true">↗</span>';
+
+      const modalContent = $('.modal-content');
+      if (modalContent) {
+        const modalTagsBlock = modalContent.querySelector('#modalTags')?.parentElement;
+        if (modalTagsBlock) {
+          modalTagsBlock.insertAdjacentElement('afterend', repositoryLink);
+        } else {
+          modalContent.appendChild(repositoryLink);
+        }
+      }
+    }
+
+    if (repositoryLink) {
+      repositoryLink.href = project.repository;
+      repositoryLink.hidden = false;
+      repositoryLink.setAttribute('aria-label', `View ${project.name} source code on GitHub`);
+    }
+  } else if (repositoryLink) {
+    repositoryLink.hidden = true;
+    repositoryLink.removeAttribute('href');
   }
 
   // Create the project image gallery if it is not already in index.html.
@@ -828,41 +862,86 @@ if (contactSection && backToTop && 'IntersectionObserver' in window) {
 }
 
 
-// Screen-size Easter eggs. The layout responds to viewport width; this label
-// reports the approximate physical display resolution when the browser allows it.
+// Display-resolution Easter egg: highlight a static outline, without animation.
 (function initScreenEasterEggs(){
-  const resolution = document.getElementById('screenResolution');
+  const outline = document.getElementById('resolutionOutline');
   const message = document.getElementById('screenMessage');
   const sideNote = document.getElementById('screenSideNote');
-  if (!resolution || !message || !sideNote) return;
+  if (!outline || !message || !sideNote) return;
 
   function updateScreenEasterEgg(){
     const pixelRatio = window.devicePixelRatio || 1;
-    const displayWidth = Math.round((window.screen && window.screen.width ? window.screen.width : window.innerWidth) * pixelRatio);
-    const displayHeight = Math.round((window.screen && window.screen.height ? window.screen.height : window.innerHeight) * pixelRatio);
-    const viewportWidth = window.innerWidth;
+    const screenWidth = Math.round((window.screen?.width || window.innerWidth) * pixelRatio);
+    const screenHeight = Math.round((window.screen?.height || window.innerHeight) * pixelRatio);
+    const longEdge = Math.max(screenWidth, screenHeight);
 
-    if (displayWidth >= 3600 || viewportWidth >= 3000) {
-      resolution.textContent = '4K DETECTED';
-      message.textContent = 'Okay, you brought the whole cinema. We made room.';
-      sideNote.textContent = 'PIXELS FOR DAYS.';
-    } else if (displayWidth >= 2400 || viewportWidth >= 2200) {
-      resolution.textContent = '1440p ENERGY';
-      message.textContent = 'More pixels, more room for good ideas.';
+    let tier = '1080';
+    if (longEdge >= 3600) tier = '2160';
+    else if (longEdge >= 2400) tier = '1440';
+
+    outline.querySelectorAll('.resolution-outline').forEach(item => {
+      const active = item.dataset.resolution === tier;
+      item.classList.toggle('is-active', active);
+      if (active) item.setAttribute('aria-current', 'true');
+      else item.removeAttribute('aria-current');
+    });
+
+    if (tier === '2160') {
+      message.textContent = '4K. Okay, you brought the whole cinema. We made room.';
+      sideNote.textContent = 'PIXELS FOR DAYS. TAKE YOUR TIME.';
+    } else if (tier === '1440') {
+      message.textContent = '1440P. A little more room for good ideas.';
       sideNote.textContent = 'WELCOME TO THE WIDE SIDE.';
-    } else if (displayWidth >= 1800 || viewportWidth >= 1700) {
-      resolution.textContent = '1080p CLASSIC';
-      message.textContent = 'A classic. Your eyes and this layout thank you.';
-      sideNote.textContent = 'YOU FOUND THE MARGINS.';
     } else {
-      resolution.textContent = 'WIDE VIEW';
-      message.textContent = 'Nice amount of pixels. Stay curious.';
-      sideNote.textContent = 'A LITTLE EXTRA SPACE.';
+      message.textContent = '1080P. A classic. Your eyes and this layout thank you.';
+      sideNote.textContent = 'GOOD THINGS FIT RIGHT HERE.';
     }
 
-    resolution.setAttribute('aria-label', `Approximate display size ${displayWidth} by ${displayHeight}`);
+    outline.setAttribute('aria-label', `Detected display: approximately ${screenWidth} by ${screenHeight} pixels`);
   }
 
   updateScreenEasterEgg();
   window.addEventListener('resize', updateScreenEasterEgg, { passive: true });
+})();
+
+
+// Cinematic introduction: map scroll progress to layered scene movement.
+(function initCinematicIntroduction() {
+  const track = document.querySelector('.intro-scroll-track');
+  const scene = document.querySelector('.intro-sticky-scene');
+  const siteNav = document.querySelector('#siteNav');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const mobileLayout = window.matchMedia('(max-width: 700px)');
+  if (!track || !scene) return;
+
+  let framePending = false;
+  function updateScene() {
+    framePending = false;
+    if (reduceMotion.matches || mobileLayout.matches) {
+      scene.style.setProperty('--intro-progress', '0');
+      if (siteNav) siteNav.classList.remove('is-intro');
+      const counter = scene.querySelector('.intro-scene-counter');
+      if (counter) counter.textContent = 'INTRODUCTION / 01—02';
+      return;
+    }
+    const rect = track.getBoundingClientRect();
+    const scrollable = Math.max(1, track.offsetHeight - scene.offsetHeight);
+    const progress = Math.max(0, Math.min(1, -rect.top / scrollable));
+    scene.style.setProperty('--intro-progress', progress.toFixed(4));
+    // Keep the centered navigation aligned with the opening parallax chapter.
+    // It transitions back to the compact header as the intro scrolls away.
+    if (siteNav) siteNav.classList.toggle('is-intro', progress < 0.16);
+    const counter = scene.querySelector('.intro-scene-counter');
+    if (counter) counter.textContent = progress < 0.34 ? 'INTRODUCTION / 01—02' : 'WHAT I BRING / 02—02';
+  }
+  function requestUpdate() {
+    if (framePending) return;
+    framePending = true;
+    window.requestAnimationFrame(updateScene);
+  }
+  window.addEventListener('scroll', requestUpdate, { passive: true });
+  window.addEventListener('resize', requestUpdate, { passive: true });
+  reduceMotion.addEventListener?.('change', requestUpdate);
+  mobileLayout.addEventListener?.('change', requestUpdate);
+  requestUpdate();
 })();
