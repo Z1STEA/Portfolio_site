@@ -1,4 +1,3 @@
-
 const projects = {
   greenplan: {
     id: '01',
@@ -28,20 +27,14 @@ const projects = {
       { src: 'assets/sg-green-poster-2.png', alt: 'SG Green Plan sustainable tomorrow poster variation' }
     ]
   },
-
   rphelper: {
-    id: '02',
-    name: 'RP-Helper',
-    type: 'PRODUCT CONCEPT / INTERACTION DESIGN',
+    id: '02', name: 'RP-Helper', type: 'PRODUCT CONCEPT / INTERACTION DESIGN',
     tagline: 'A simpler way to get things done.',
     desc: 'RP-Helper explores how a student-focused tool could bring useful tasks and information together. The interface is organised to help users find what they need without digging through too many screens.',
     outcome: 'The concept uses clear navigation, focused task flows and feedback to show users what happens after each action.',
     tags: ['Interaction design', 'Design system', 'Usability'],
-    screens: ['Overview', 'Task flow', 'Confirmation'],
-    color: 'violet',
-    glyph: '◈'
+    screens: ['Overview', 'Task flow', 'Confirmation'], color: 'violet', glyph: '◈'
   },
-
   lab: {
     id: '03',
     name: 'RP Online Enrolment Redesign',
@@ -62,49 +55,29 @@ const projects = {
       { src: 'assets/rp-enrolment-redesign.png', alt: 'Redesigned Republic Polytechnic PET online enrolment page' }
     ]
   },
-
-  pocketplan: {
-    id: '04',
-    name: 'PocketPlan',
-    type: 'WEB APP / PERSONAL FINANCE',
-    tagline: 'A clearer view of everyday spending.',
-    desc: 'PocketPlan is a personal finance dashboard for keeping track of income and expenses. Users can record transactions, set a monthly budget and review their spending in one place.',
-    outcome: 'The dashboard brings balances, transactions and budget progress together. Data is saved locally in the browser.',
-    tags: ['Dashboard UI', 'JavaScript', 'Responsive design'],
-    screens: ['Overview', 'Add transaction', 'Monthly budget'],
-    color: 'mint',
-    glyph: '◉'
-  },
-
-  tabsplit: {
-    id: '05',
-    name: 'TabSplit',
-    type: 'WEB APP / GROUP BILL SPLITTING',
-    tagline: 'Know what everyone needs to pay.',
-    desc: 'TabSplit helps a group work out a bill when people ordered different things. Add diners and items, assign each item and calculate each person’s share, including service charge and tax.',
-    outcome: 'The result is an itemised breakdown that makes it easier to check each person’s share and send the summary to the group.',
-    tags: ['Product design', 'Vanilla JavaScript', 'SGD'],
-    screens: ['Add people and items', 'Assign items', 'Split the total'],
-    color: 'violet',
-    glyph: '÷'
+  billsplitz: {
+    id: '04', name: 'Billsplitz', type: 'PERSONAL PROJECT / WEB APPLICATION',
+    tagline: 'Good food. Easy splits.',
+    desc: 'Billsplitz is a personal web application designed to make splitting restaurant bills easier. It supports both equal splitting and splitting by person, so each diner can pay according to what they ordered.',
+    outcome: 'The calculator supports Singapore Dollars, GST (9%), service charge (10%), nett-price handling and optional tips. Users can add or remove people, enter each person’s food amount, see automatically calculated totals, switch between light and dark themes, reset the calculator and copy a split summary. The interface is designed to make the bill easier to understand before everyone pays.',
+    tags: ['Personal project', 'Web application', 'Vanilla JavaScript', 'Responsive UI', 'Bill calculation', 'SGD'],
+    screens: ['Choose equal split or by-person split', 'Enter the bill total and number of people', 'Add each person’s food amount', 'Apply GST, service charge or nett pricing', 'Add a preset or custom tip', 'Review and copy the split summary'],
+    color: 'orange', glyph: '÷',
+    media: [
+      { src: 'assets/billsplitz-light-mode.png', alt: 'Billsplitz light mode — equal split calculator' },
+      { src: 'assets/billsplitz-by-person.png', alt: 'Billsplitz by-person mode — enter each person’s food amount' },
+      { src: 'assets/billsplitz-dark-mode.png', alt: 'Billsplitz dark mode — equal split calculator' }
+    ]
   },
 
   phonepad: {
-    id: '06',
+    id: '05',
     name: 'PhonePad',
     type: 'HANDS-ON INNOVATION / TEAM PRODUCT DESIGN',
     tagline: 'Build better study habits by making distractions harder to reach, not impossible to access.',
     desc: 'PhonePad is a team-based hands-on innovation project designed to help students manage phone distractions while studying. It is made for people who want to build their self-discipline but may find it difficult to resist checking their phones. Rather than locking the phone away or preventing access completely, PhonePad introduces a physical obstacle that makes reaching for the phone take more effort.',
     outcome: 'The phone is held in place by a rubber elastic strap that users must pull firmly to remove their device. This added effort creates a pause before checking the phone, while still allowing students to retrieve it during breaks or when they receive an important call. A charging port at the bottom also allows the phone to charge while it remains inside the case during study sessions. The design is based on the idea that creating a manageable obstacle can encourage more mindful phone use without making the product feel overly restrictive. The project developed from an initial cardboard prototype into 3D-printed components and a refined physical prototype. The team presented it at a school project competition and received the Silver Award (second place).',
-    tags: [
-      'Hands-on innovation',
-      'Team project',
-      'Product design',
-      'Behavioural design',
-      'Physical prototyping',
-      '3D printing',
-      'Silver Award'
-    ],
+    tags: ['Hands-on innovation', 'Team project', 'Product design', 'Behavioural design', 'Physical prototyping', '3D printing', 'Silver Award'],
     screens: [
       'The problem: phone distractions during study',
       'Design approach: an obstacle instead of a lockout',
@@ -127,24 +100,42 @@ const projects = {
       { src: 'assets/phonepad-silver-award.png', alt: 'PhonePad team Silver Award — second place' }
     ],
     video: 'assets/phonepad-demo.mp4'
+  },
+  ezgit: {
+    id: '06',
+    name: 'EZGit',
+    type: 'COLLABORATIVE PROJECT / DEVELOPER TOOL',
+    tagline: 'GitHub, made easier — one small idea at a time.',
+    desc: 'EZGit is a collaborative project developed with a friend. We felt that GitHub could be intimidating for beginners, and that its learning experience was not always welcoming to people with ADHD or dyslexia. We wanted to create a calmer, more approachable environment where people can learn what GitHub features do while also using the application to manage their own projects.',
+    outcome: 'EZGit is more than a learning guide: it has working GitHub API integration, Git functionality and GitHub account login. Its interface brings together a project workspace, version experiments, a visual introduction to GitHub concepts and a review-changes area. The project is still actively being developed, so features and workflows may continue to evolve.',
+    tags: ['Collaborative project', 'GitHub API', 'Git integration', 'GitHub authentication', 'Accessibility-minded UX', 'Developer tools', 'Active development'],
+    screens: [
+      'Workspace overview and project navigation',
+      'Explore versions and experiment safely',
+      'Learn GitHub through visual building blocks',
+      'Review proposed changes before combining them',
+      'Connect and work with a personal GitHub account',
+      'Ongoing development and refinement'
+    ],
+    color: 'violet',
+    glyph: 'e',
+    media: [
+      { src: 'assets/ezgit-overview.png', alt: 'EZGit workspace overview dashboard' },
+      { src: 'assets/ezgit-versions.png', alt: 'EZGit visual project versions and experiment paths' },
+      { src: 'assets/ezgit-learn-github.png', alt: 'EZGit Learn GitHub visual introduction and concept cards' },
+      { src: 'assets/ezgit-review-changes.png', alt: 'EZGit review changes interface with proposed changes' }
+    ]
   }
 };
 
-
-// Project aliases
-
+// Support both the original HTML card IDs and the newer project names.
 projects.sggreenplan = projects.greenplan;
 projects.enrolmentdesign = projects.lab;
 projects.rpenrolment = projects.lab;
-
-
-// Basic selectors
+projects.tabsplit = projects.billsplitz;
 
 const $ = (selector) => document.querySelector(selector);
 const $$ = (selector) => [...document.querySelectorAll(selector)];
-
-
-// Footer year
 
 const now = new Date();
 
@@ -176,7 +167,6 @@ if (menuToggle && navLinks) {
   }));
 }
 
-
 // Project modal
 
 const backdrop = $('#modalBackdrop');
@@ -185,7 +175,9 @@ const modal = $('.project-modal');
 function openProject(key) {
   const project = projects[key];
 
-  if (!project || !modal || !backdrop) return;
+  if (!project) return;
+
+  if (!modal || !backdrop) return;
 
   modal.className = `project-modal ${project.color}`;
 
@@ -218,7 +210,6 @@ function openProject(key) {
   }
 
   // Create the project image gallery if it is not already in index.html.
-
   let modalGallery = $('#modalGallery');
 
   if (!modalGallery) {
@@ -228,7 +219,6 @@ function openProject(key) {
     modalGallery.setAttribute('aria-label', 'Project images');
 
     const modalContent = $('.modal-content');
-
     if (modalContent) {
       modalContent.appendChild(modalGallery);
     }
@@ -268,32 +258,21 @@ function openProject(key) {
 
   backdrop.hidden = false;
   document.body.style.overflow = 'hidden';
-
   const closeButton = $('#modalClose');
   if (closeButton) closeButton.focus();
 }
 
-
 function closeProject() {
   if (backdrop) backdrop.hidden = true;
-
-  if (imageZoom.hidden) {
-    document.body.style.overflow = '';
-  }
+  if (imageZoom.hidden) document.body.style.overflow = '';
 }
-
 
 $$('[data-project]').forEach(button => {
   button.addEventListener('click', () => openProject(button.dataset.project));
 });
 
-
 const modalClose = $('#modalClose');
-
-if (modalClose) {
-  modalClose.addEventListener('click', closeProject);
-}
-
+if (modalClose) modalClose.addEventListener('click', closeProject);
 
 if (backdrop) {
   backdrop.addEventListener('click', e => {
@@ -301,17 +280,23 @@ if (backdrop) {
   });
 }
 
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    if (!imageZoom.hidden) {
+      closeImageZoom();
+    } else if (backdrop && !backdrop.hidden) {
+      closeProject();
+    }
+  }
+});
 
-// Image zoom viewer
-
+// Image zoom viewer. It is created here, so no extra HTML is required.
 const imageZoom = document.createElement('div');
-
 imageZoom.className = 'image-zoom-overlay';
 imageZoom.hidden = true;
 imageZoom.setAttribute('role', 'dialog');
 imageZoom.setAttribute('aria-modal', 'true');
 imageZoom.setAttribute('aria-label', 'Enlarged project image');
-
 imageZoom.innerHTML = `
   <button class="image-zoom-close" type="button" aria-label="Close enlarged image">×</button>
   <img class="image-zoom-picture" alt="">
@@ -324,12 +309,10 @@ const imageZoomPicture = imageZoom.querySelector('.image-zoom-picture');
 const imageZoomCaption = imageZoom.querySelector('.image-zoom-caption');
 const imageZoomClose = imageZoom.querySelector('.image-zoom-close');
 
-
-// Responsive modal and gallery styling
-
+// Keep the viewer styling self-contained so style.css does not need changes.
 const imageZoomStyles = document.createElement('style');
-
 imageZoomStyles.textContent = `
+  /* Desktop case-study window: wider, shorter and centred. */
   .project-modal {
     width: min(1180px, calc(100vw - 64px)) !important;
     max-width: 1180px !important;
@@ -344,12 +327,13 @@ imageZoomStyles.textContent = `
     max-width: none !important;
   }
 
-  #modalDesc,
-  #modalOutcome {
+  /* Keep the challenge and design-intent columns balanced. */
+  #modalDesc, #modalOutcome {
     min-width: 0;
     overflow-wrap: anywhere;
   }
 
+  /* Three compact columns on desktop. Each card sizes to its own content. */
   .modal-gallery {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -358,15 +342,8 @@ imageZoomStyles.textContent = `
     margin-top: 24px;
   }
 
-  .modal-gallery-heading {
-    grid-column: 1 / -1;
-  }
-
-  .modal-gallery-heading p {
-    margin: 6px 0 0;
-    opacity: .7;
-    font-size: .85rem;
-  }
+  .modal-gallery-heading { grid-column: 1 / -1; }
+  .modal-gallery-heading p { margin: 6px 0 0; opacity: .7; font-size: .85rem; }
 
   .modal-gallery-item {
     min-width: 0;
@@ -398,9 +375,7 @@ imageZoomStyles.textContent = `
     transition: transform .25s ease;
   }
 
-  .gallery-image-button:hover img {
-    transform: scale(1.035);
-  }
+  .gallery-image-button:hover img { transform: scale(1.035); }
 
   .gallery-zoom-hint {
     position: absolute;
@@ -444,9 +419,7 @@ imageZoomStyles.textContent = `
     backdrop-filter: blur(12px);
   }
 
-  .image-zoom-overlay[hidden] {
-    display: none;
-  }
+  .image-zoom-overlay[hidden] { display: none; }
 
   .image-zoom-picture {
     display: block;
@@ -482,41 +455,27 @@ imageZoomStyles.textContent = `
     cursor: pointer;
   }
 
+  /* Tablet: two columns. */
   @media (max-width: 900px) {
     .project-modal {
       width: calc(100vw - 36px) !important;
       max-width: none !important;
     }
-
-    .modal-gallery {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
+    .modal-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
 
+  /* Phone: full-width modal and one-column gallery. */
   @media (max-width: 600px) {
     .project-modal {
       width: calc(100vw - 20px) !important;
       max-height: calc(100vh - 20px) !important;
     }
-
-    .modal-gallery {
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-
-    .image-zoom-overlay {
-      padding: 60px 12px 20px;
-    }
-
-    .image-zoom-picture {
-      max-width: 96vw;
-      max-height: calc(100vh - 120px);
-    }
+    .modal-gallery { grid-template-columns: 1fr; gap: 12px; }
+    .image-zoom-overlay { padding: 60px 12px 20px; }
+    .image-zoom-picture { max-width: 96vw; max-height: calc(100vh - 120px); }
   }
 `;
-
 document.head.appendChild(imageZoomStyles);
-
 
 function openImageZoom(image) {
   if (!image || !imageZoomPicture) return;
@@ -524,13 +483,10 @@ function openImageZoom(image) {
   imageZoomPicture.src = image.currentSrc || image.src;
   imageZoomPicture.alt = image.alt || 'Enlarged project image';
   imageZoomCaption.textContent = image.alt || '';
-
   imageZoom.hidden = false;
   document.body.style.overflow = 'hidden';
-
   imageZoomClose.focus();
 }
-
 
 function closeImageZoom() {
   if (!imageZoom || imageZoom.hidden) return;
@@ -543,9 +499,7 @@ function closeImageZoom() {
   }
 }
 
-
 // Click a gallery picture to enlarge it.
-
 document.addEventListener('click', event => {
   const imageButton = event.target.closest('.gallery-image-button');
 
@@ -555,7 +509,6 @@ document.addEventListener('click', event => {
   }
 });
 
-
 imageZoomClose.addEventListener('click', closeImageZoom);
 
 imageZoom.addEventListener('click', event => {
@@ -564,44 +517,29 @@ imageZoom.addEventListener('click', event => {
   }
 });
 
-
-document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') {
-    if (!imageZoom.hidden) {
-      closeImageZoom();
-    } else if (backdrop && !backdrop.hidden) {
-      closeProject();
-    }
-  }
-});
-
-
 // Copy email
 
 const copyEmail = $('#copyEmail');
 
-if (copyEmail) {
-  copyEmail.addEventListener('click', async () => {
-    const email = 'weihan5925@gmail.com'; // Replace this with your real email.
+copyEmail.addEventListener('click', async () => {
+  const email = 'weihan5925@gmail.com'; // Replace this with your real email.
 
-    try {
-      await navigator.clipboard.writeText(email);
+  try {
+    await navigator.clipboard.writeText(email);
 
-      copyEmail.innerHTML = 'EMAIL COPIED ✓';
+    copyEmail.innerHTML = 'EMAIL COPIED ✓';
 
-      setTimeout(() => {
-        copyEmail.innerHTML = 'COPY MY EMAIL <span>↗</span>';
-      }, 1800);
+    setTimeout(() => {
+      copyEmail.innerHTML = 'COPY MY EMAIL <span>↗</span>';
+    }, 1800);
 
-    } catch {
-      window.location.href = `mailto:${email}`;
-    }
-  });
-}
+  } catch {
+    window.location.href = `mailto:${email}`;
+  }
+});
 
-
-// Expand and collapse the past game-development projects
-
+// =====================================
+/* Expand and collapse the past game-development projects */
 const gameDevGrid = document.querySelector('.game-dev-grid');
 const gameDevToggle = document.querySelector('#gameDevToggle');
 
@@ -610,7 +548,6 @@ if (gameDevGrid && gameDevToggle) {
     const isExpanded = gameDevGrid.classList.toggle('is-expanded');
 
     gameDevToggle.setAttribute('aria-expanded', String(isExpanded));
-
     gameDevToggle.innerHTML = isExpanded
       ? 'SHOW LESS <span aria-hidden="true">−</span>'
       : 'VIEW MORE GAME PROJECTS <span aria-hidden="true">＋</span>';
@@ -618,21 +555,18 @@ if (gameDevGrid && gameDevToggle) {
 }
 
 
-/* Soft liquid ribbon that drags behind the pointer */
 
+
+/* Soft liquid ribbon that drags behind the pointer */
 const liquidCanvas = document.querySelector('.liquid-trail');
 
-if (
-  liquidCanvas &&
-  window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
-  !window.matchMedia('(prefers-reduced-motion: reduce)').matches
-) {
+if (liquidCanvas &&
+    window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
+    !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const ctx = liquidCanvas.getContext('2d');
-
   let width = window.innerWidth;
   let height = window.innerHeight;
   let pixelRatio = Math.min(window.devicePixelRatio || 1, 1.5);
-
   let pointer = { x: width / 2, y: height / 2, active: false };
   let points = [];
   let lastTime = 0;
@@ -641,26 +575,21 @@ if (
     width = window.innerWidth;
     height = window.innerHeight;
     pixelRatio = Math.min(window.devicePixelRatio || 1, 1.5);
-
     liquidCanvas.width = Math.round(width * pixelRatio);
     liquidCanvas.height = Math.round(height * pixelRatio);
-
     liquidCanvas.style.width = width + 'px';
     liquidCanvas.style.height = height + 'px';
-
     ctx.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
   }
 
   window.addEventListener('resize', resizeLiquidCanvas);
   resizeLiquidCanvas();
 
-  document.addEventListener('pointermove', event => {
+  document.addEventListener('pointermove', (event) => {
     const now = performance.now();
     const previous = points[points.length - 1];
-
     const dx = previous ? event.clientX - previous.x : 0;
     const dy = previous ? event.clientY - previous.y : 0;
-
     const speed = Math.min(Math.hypot(dx, dy), 34);
 
     pointer.x = event.clientX;
@@ -687,7 +616,6 @@ if (
     lastTime = time;
 
     ctx.clearRect(0, 0, width, height);
-
     points = points.filter(point => point.life > 0.035);
 
     if (points.length > 1) {
@@ -697,39 +625,29 @@ if (
       for (let i = 1; i < points.length; i++) {
         const previous = points[i - 1];
         const current = points[i];
-
         const progress = i / points.length;
         const alpha = Math.min(previous.life, current.life) * progress * 0.22;
         const strokeWidth = current.width * progress;
 
         ctx.beginPath();
-
         ctx.moveTo(previous.x, previous.y);
-
         ctx.quadraticCurveTo(
           (previous.x + current.x) / 2,
           (previous.y + current.y) / 2 - Math.min(10, strokeWidth),
           current.x,
           current.y
         );
-
         ctx.strokeStyle = i % 3 === 0
           ? `rgba(212,255,63,${alpha})`
           : `rgba(143,123,255,${alpha * 1.45})`;
-
         ctx.lineWidth = strokeWidth;
         ctx.shadowBlur = 15;
-
-        ctx.shadowColor = i % 3 === 0
-          ? 'rgba(212,255,63,.22)'
-          : 'rgba(143,123,255,.28)';
-
+        ctx.shadowColor = i % 3 === 0 ? 'rgba(212,255,63,.22)' : 'rgba(143,123,255,.28)';
         ctx.stroke();
       }
     }
 
     ctx.shadowBlur = 0;
-
     points.forEach(point => {
       point.life -= 0.018 * delta;
       point.width *= 0.997;
@@ -743,9 +661,7 @@ if (
 
 
 /* Scroll reveal choreography */
-
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
 const revealTargets = [
   '.section-heading',
   '.approach-title',
@@ -761,25 +677,15 @@ const revealTargets = [
 
 if (!reduceMotion && 'IntersectionObserver' in window) {
   const revealElements = document.querySelectorAll(revealTargets.join(','));
-
   revealElements.forEach((element, index) => {
     element.setAttribute('data-reveal', index % 5 === 0 ? 'left' : 'up');
-
-    element.style.setProperty(
-      '--reveal-delay',
-      `${(index % 4) * 85}ms`
-    );
+    element.style.setProperty('--reveal-delay', `${(index % 4) * 85}ms`);
   });
 
   // Cards enter in small waves instead of appearing all at once.
-
   document.querySelectorAll('.project-card, .game-dev-card').forEach((element, index) => {
     element.setAttribute('data-reveal', 'up');
-
-    element.style.setProperty(
-      '--reveal-delay',
-      `${(index % 3) * 110}ms`
-    );
+    element.style.setProperty('--reveal-delay', `${(index % 3) * 110}ms`);
   });
 
   document.body.classList.add('js-scroll-ready');
@@ -796,29 +702,18 @@ if (!reduceMotion && 'IntersectionObserver' in window) {
     rootMargin: '0px 0px -45px 0px'
   });
 
-  document.querySelectorAll('[data-reveal]').forEach(element => {
-    revealObserver.observe(element);
-  });
+  document.querySelectorAll('[data-reveal]').forEach(element => revealObserver.observe(element));
 }
 
-
-// Scroll progress indicator
-
+// Scroll progress indicator, updated efficiently once per animation frame.
 const progressFill = document.querySelector('.scroll-progress span');
-
 let progressTicking = false;
 
 function updateScrollProgress() {
   if (!progressFill) return;
-
   const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
-
-  const progress = scrollableHeight > 0
-    ? window.scrollY / scrollableHeight
-    : 0;
-
+  const progress = scrollableHeight > 0 ? window.scrollY / scrollableHeight : 0;
   progressFill.style.transform = `scaleX(${Math.min(1, Math.max(0, progress))})`;
-
   progressTicking = false;
 }
 
@@ -828,105 +723,69 @@ window.addEventListener('scroll', () => {
     progressTicking = true;
   }
 }, { passive: true });
-
 updateScrollProgress();
 
-
-// Chapter awareness
-
+/* Chapter awareness: stable in both directions, including short final sections. */
 const chapterLinks = [...document.querySelectorAll('[data-chapter]')];
-
 const chapterSections = chapterLinks
   .map(link => document.getElementById(link.dataset.chapter))
   .filter(Boolean);
-
 const chapterCurrent = document.getElementById('chapterRailCurrent');
 const chapterFill = document.getElementById('chapterRailFill');
 const backToTop = document.querySelector('.back-to-top');
-
-const chapterNames = [
-  'WORK',
-  'GAME DEV',
-  'PROCESS',
-  'ABOUT',
-  'BACKGROUND',
-  'CONTACT'
-];
-
+const chapterNames = ['WORK', 'GAME DEV', 'PROCESS', 'ABOUT', 'BACKGROUND', 'CONTACT'];
 let activeChapterIndex = -1;
 let chapterUpdatePending = false;
 
-
 function activateChapter(index) {
-  if (
-    index < 0 ||
-    index >= chapterSections.length ||
-    index === activeChapterIndex
-  ) {
-    return;
-  }
-
+  if (index < 0 || index >= chapterSections.length || index === activeChapterIndex) return;
   activeChapterIndex = index;
 
   chapterLinks.forEach((link, linkIndex) => {
-    if (linkIndex === index) {
-      link.setAttribute('aria-current', 'location');
-    } else {
-      link.removeAttribute('aria-current');
-    }
+    if (linkIndex === index) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
   });
 
   if (chapterCurrent) {
     chapterCurrent.textContent = `0${index + 1} / ${chapterNames[index] || 'SECTION'}`;
   }
-
   if (chapterFill) {
     const progress = chapterSections.length > 1
       ? (index / (chapterSections.length - 1)) * 100
       : 0;
-
     chapterFill.style.height = `${progress}%`;
   }
 }
 
-
 function updateActiveChapter() {
   chapterUpdatePending = false;
-
   if (!chapterSections.length) return;
 
   const scrollBottom = window.scrollY + window.innerHeight;
   const pageBottom = document.documentElement.scrollHeight - 4;
 
-  // Activate the final section when the page reaches its bottom.
-
+  // The final section can be too short to reach the reading line before
+  // the browser reaches the bottom of the page, so explicitly activate it.
   if (scrollBottom >= pageBottom) {
     activateChapter(chapterSections.length - 1);
     return;
   }
 
   const readingLine = Math.min(window.innerHeight * 0.32, 260);
-
   let nextIndex = 0;
 
   chapterSections.forEach((section, index) => {
-    if (section.getBoundingClientRect().top <= readingLine) {
-      nextIndex = index;
-    }
+    if (section.getBoundingClientRect().top <= readingLine) nextIndex = index;
   });
 
   activateChapter(nextIndex);
 }
 
-
 function requestChapterUpdate() {
   if (chapterUpdatePending) return;
-
   chapterUpdatePending = true;
-
   window.requestAnimationFrame(updateActiveChapter);
 }
-
 
 if (chapterSections.length) {
   window.addEventListener('scroll', requestChapterUpdate, { passive: true });
@@ -934,6 +793,7 @@ if (chapterSections.length) {
   window.addEventListener('load', requestChapterUpdate);
   window.addEventListener('hashchange', requestChapterUpdate);
 
+  // Update immediately when a chapter link is selected, then confirm after scrolling.
   chapterLinks.forEach((link, index) => {
     link.addEventListener('click', () => activateChapter(index));
   });
@@ -941,45 +801,68 @@ if (chapterSections.length) {
   requestChapterUpdate();
 }
 
-
-// Back-to-top button
-
 let backTopTicking = false;
-
 window.addEventListener('scroll', () => {
   if (backTopTicking) return;
-
   backTopTicking = true;
-
   requestAnimationFrame(() => {
     if (backToTop) {
-      backToTop.classList.toggle(
-        'is-visible',
-        window.scrollY > window.innerHeight * 0.75
-      );
+      backToTop.classList.toggle('is-visible', window.scrollY > window.innerHeight * 0.75);
     }
-
     backTopTicking = false;
   });
 }, { passive: true });
 
 
-// Hide the back-to-top control while the contact section is visible.
-
+// Hide the floating back-to-top control while the contact area is on screen,
+// so it never competes with or covers the main contact button.
 const contactSection = document.querySelector('#contact');
-
-if (
-  contactSection &&
-  backToTop &&
-  'IntersectionObserver' in window
-) {
+if (contactSection && backToTop && 'IntersectionObserver' in window) {
   const contactVisibilityObserver = new IntersectionObserver(entries => {
     const contactIsVisible = entries.some(entry => entry.isIntersecting);
-
     backToTop.classList.toggle('is-contact-visible', contactIsVisible);
   }, {
     threshold: 0.08
   });
-
   contactVisibilityObserver.observe(contactSection);
 }
+
+
+// Screen-size Easter eggs. The layout responds to viewport width; this label
+// reports the approximate physical display resolution when the browser allows it.
+(function initScreenEasterEggs(){
+  const resolution = document.getElementById('screenResolution');
+  const message = document.getElementById('screenMessage');
+  const sideNote = document.getElementById('screenSideNote');
+  if (!resolution || !message || !sideNote) return;
+
+  function updateScreenEasterEgg(){
+    const pixelRatio = window.devicePixelRatio || 1;
+    const displayWidth = Math.round((window.screen && window.screen.width ? window.screen.width : window.innerWidth) * pixelRatio);
+    const displayHeight = Math.round((window.screen && window.screen.height ? window.screen.height : window.innerHeight) * pixelRatio);
+    const viewportWidth = window.innerWidth;
+
+    if (displayWidth >= 3600 || viewportWidth >= 3000) {
+      resolution.textContent = '4K DETECTED';
+      message.textContent = 'Okay, you brought the whole cinema. We made room.';
+      sideNote.textContent = 'PIXELS FOR DAYS.';
+    } else if (displayWidth >= 2400 || viewportWidth >= 2200) {
+      resolution.textContent = '1440p ENERGY';
+      message.textContent = 'More pixels, more room for good ideas.';
+      sideNote.textContent = 'WELCOME TO THE WIDE SIDE.';
+    } else if (displayWidth >= 1800 || viewportWidth >= 1700) {
+      resolution.textContent = '1080p CLASSIC';
+      message.textContent = 'A classic. Your eyes and this layout thank you.';
+      sideNote.textContent = 'YOU FOUND THE MARGINS.';
+    } else {
+      resolution.textContent = 'WIDE VIEW';
+      message.textContent = 'Nice amount of pixels. Stay curious.';
+      sideNote.textContent = 'A LITTLE EXTRA SPACE.';
+    }
+
+    resolution.setAttribute('aria-label', `Approximate display size ${displayWidth} by ${displayHeight}`);
+  }
+
+  updateScreenEasterEgg();
+  window.addEventListener('resize', updateScreenEasterEgg, { passive: true });
+})();
