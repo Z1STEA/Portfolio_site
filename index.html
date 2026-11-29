@@ -73,14 +73,14 @@
         <p>A mix of app concepts, web projects and small experiments. Each one has helped me practise a different part of design and development.</p>
       </div>
       <div class="project-grid">
-        <button class="project-card mint" data-project="greenplan" aria-label="Open GreenPlan case study">
+        <button class="project-card mint" data-project="greenplan" aria-label="Open SG Green Plan Energy Reset case study">
           <div class="project-visual">
             <div class="project-top"><span>PROJECT_01</span><span>2026</span></div>
-            <div class="greenplan-art"><div class="gp-sun">✳</div><div class="gp-phone"><div class="phone-notch"></div><span class="phone-kicker">MY DAILY IMPACT</span><strong>Small steps.<br>Real change.</strong><div class="leaf-orb">✳</div><div class="phone-progress"><span></span></div><small>WEEKLY PROGRESS <b>72%</b></small></div><div class="gp-caption">GROW A BETTER<br>EVERYDAY ↗</div></div>
+            <img class="project-cover-image" src="assets/sg-green-moodboard.png" alt="SG Green Plan Energy Reset campaign moodboard">
             <span class="project-open">↗</span>
           </div>
-          <div class="project-info"><div><span class="project-type">MOBILE APP / UX CASE STUDY</span><h3>GreenPlan</h3><p>Make greener choices feel effortless.</p></div><span class="project-index">01</span></div>
-          <div class="project-tags"><span>UX strategy</span><span>Mobile UI</span><span>Prototyping</span></div>
+          <div class="project-info"><div><span class="project-type">SCHOOL PROJECT / GRAPHIC DESIGN</span><h3>SG Green Plan — Energy Reset</h3><p>Powering Singapore forward with cleaner energy.</p></div><span class="project-index">01</span></div>
+          <div class="project-tags"><span>Graphic design</span><span>Digital campaign</span><span>Typography</span></div>
         </button>
         <button class="project-card violet" data-project="rphelper" aria-label="Open RP-Helper case study">
           <div class="project-visual">
@@ -91,14 +91,14 @@
           <div class="project-info"><div><span class="project-type">PRODUCT CONCEPT / INTERACTION DESIGN</span><h3>RP-Helper</h3><p>Less friction. More flow.</p></div><span class="project-index">02</span></div>
           <div class="project-tags"><span>Interaction design</span><span>Design system</span><span>Usability</span></div>
         </button>
-        <button class="project-card orange" data-project="lab" aria-label="Open Interface Lab case study">
+        <button class="project-card orange" data-project="lab" aria-label="Open RP Online Enrolment Redesign case study">
           <div class="project-visual">
             <div class="project-top"><span>PROJECT_03</span><span>ONGOING</span></div>
-            <div class="lab-art"><div class="lab-ring ring-a"></div><div class="lab-ring ring-b"></div><div class="lab-shape">✳</div><div class="lab-label">HOVER / FEEDBACK / MOTION</div><div class="lab-cursor">↖ <span>TRY ME</span></div><div class="lab-number">EX—003</div></div>
+            <img class="project-cover-image" src="assets/rp-enrolment-redesign.png" alt="Redesigned Republic Polytechnic online enrolment page">
             <span class="project-open">↗</span>
           </div>
-          <div class="project-info"><div><span class="project-type">CREATIVE CODING / EXPERIMENT</span><h3>Interface Lab</h3><p>Small interactions, big personality.</p></div><span class="project-index">03</span></div>
-          <div class="project-tags"><span>Micro-interactions</span><span>Motion</span><span>CSS</span></div>
+          <div class="project-info"><div><span class="project-type">PERSONAL PROJECT / UI/UX DESIGN</span><h3>RP Online Enrolment Redesign</h3><p>A clearer, more organised enrolment experience.</p></div><span class="project-index">03</span></div>
+          <div class="project-tags"><span>UI/UX design</span><span>Web redesign</span><span>Form design</span></div>
         </button>
         <button class="project-card teal" data-project="pocketplan" aria-label="Open PocketPlan case study">
           <div class="project-visual"><div class="project-top"><span>PROJECT_04</span><span>2026</span></div>
@@ -114,8 +114,17 @@
           <div class="project-info"><div><span class="project-type">WEB APP / GROUP BILL SPLITTING</span><h3>TabSplit</h3><p>Make splitting the bill less awkward.</p></div><span class="project-index">05</span></div>
           <div class="project-tags"><span>Product design</span><span>Vanilla JS</span><span>SGD</span></div>
         </button>
+        <button class="project-card teal" data-project="phonepad" aria-label="Open PhonePad innovation project case study">
+          <div class="project-visual">
+            <div class="project-top"><span>PROJECT_06</span><span>SCHOOL PROJECT</span></div>
+            <img class="project-cover-image" src="assets/phonepad-concept.png" alt="PhonePad product design concept">
+            <span class="project-open">↗</span>
+          </div>
+          <div class="project-info"><div><span class="project-type">SCHOOL PROJECT / PRODUCT DESIGN</span><h3>Hands-On Innovation — PhonePad</h3><p>An early product design concept.</p></div><span class="project-index">06</span></div>
+          <div class="project-tags"><span>Innovation</span><span>Product design</span><span>Concept development</span></div>
+        </button>
       </div>
-      <div class="work-bottom"><span>05 PROJECTS / 05 DIFFERENT QUESTIONS</span><span>MORE EXPERIMENTS LOADING <span class="loading-bars"><i></i><i></i><i></i></span></span></div>
+      <div class="work-bottom"><span>06 PROJECTS / 06 DIFFERENT QUESTIONS</span><span>MORE EXPERIMENTS LOADING <span class="loading-bars"><i></i><i></i><i></i></span></span></div>
     </section>
     <section class="game-dev-section section-wrap" id="game-dev">
       <div class="section-heading">
@@ -341,6 +350,7 @@
         <div><span class="mono">DESIGN INTENT</span><p id="modalOutcome"></p></div>
         <div class="modal-wide"><span class="mono">EXPERIENCE BREAKDOWN</span><div class="modal-steps" id="modalSteps"></div></div>
         <div class="modal-wide"><span class="mono">FOCUS AREAS</span><div class="modal-tags" id="modalTags"></div></div>
+        <div class="modal-wide modal-gallery-wrap" id="modalGallery" hidden></div>
         
       </div>
     </section>
