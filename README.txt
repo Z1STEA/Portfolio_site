@@ -47,3 +47,13 @@ Navigation overlap fix: The intro nav now reserves a dedicated central grid colu
 Final intro-nav spacing adjustment: widened the central reserved area to 430px on desktop (300px on tablet) so the PROCESS link and other navigation labels cannot overlap the enlarged wordmark.
 
 Bilingual identity update: Added 陈伟涵 beside TEO WEI HAN in the header wordmark, with a lime accent, and added it to the footer signature. The English name remains first and the existing role descriptor stays below.
+
+Navigation refinement: During the desktop opening/parallax state, the identity is now stacked and centered: W✳ mark on top, English and Chinese names centered below, and the role descriptor centered underneath. Navigation links sit on a separate lower row to avoid colliding with the identity. The normal compact navbar remains unchanged after scrolling; mobile navigation remains unchanged.
+
+Navbar overlap fix: The intro navigation now reserves a dedicated central gap around the stacked logo/name/descriptor. PROCESS and the other right-side links are placed beyond that gap, so they no longer render behind the identity.
+
+Navigation typography update: Increased desktop intro navigation link text to 12px, section numbers to 11px, and enlarged the LET'S TALK button text and padding for better readability. The reserved center gap remains in place.
+
+Intro navigation spacing refinement: Corrected the desktop intro navigation grid to use eight explicit columns, matching all seven links and the central identity gap. The previous layout created an unintended implicit column, making the gap uneven. Links are now distributed more consistently across the width while preserving the centered identity and larger text.
+
+Definitive intro navbar collision fix: Replaced the too-narrow center exclusion lane with three full grid tracks. The first three links occupy columns 1–3; columns 4–6 are reserved exclusively for the centered logo/name/descriptor; PROCESS, ABOUT, BACKGROUND and LET'S TALK occupy columns 7–10. This prevents PROCESS from entering the identity area even as viewport width changes. Mobile and scrolled compact navigation are unaffected.

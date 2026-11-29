@@ -1226,440 +1226,9 @@ header, main, footer {
 .modal-repository-link span:last-child{font-size:16px}
 .modal-repository-link[hidden]{display:none}
 
-
-/* =========================================================
-   INTRO NAVIGATION — centered wordmark, split navigation.
-   The intro state is activated by the same scroll progress
-   that drives the parallax scene, then returns to the compact
-   left-aligned navigation as the introduction moves on.
-========================================================= */
-.topbar {
-  display: grid;
-  grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
-  align-items: center;
-  gap: clamp(16px,2.2vw,34px);
-  transition: grid-template-columns .65s cubic-bezier(.2,.75,.25,1),
-              height .65s cubic-bezier(.2,.75,.25,1),
-              padding .65s cubic-bezier(.2,.75,.25,1),
-              background .4s ease,
-              border-color .4s ease;
-}
-.topbar .wordmark {
-  grid-column: 1;
-  grid-row: 1;
-  justify-self: start;
-  white-space: nowrap;
-  transition: transform .7s cubic-bezier(.2,.75,.25,1), gap .7s ease;
-}
-.topbar .nav-side {
-  display: flex;
-  align-items: center;
-  min-width: 0;
-  gap: clamp(14px,1.8vw,28px);
-  transition: transform .7s cubic-bezier(.2,.75,.25,1), opacity .45s ease;
-}
-.topbar .nav-side-left { grid-column: 2; grid-row: 1; justify-content: flex-end; }
-.topbar .nav-side-right { grid-column: 3; grid-row: 1; justify-content: flex-end; }
-.topbar .nav-links {
-  display: flex;
-  align-items: center;
-  gap: clamp(10px,1.35vw,22px);
-  white-space: nowrap;
-}
-.topbar .nav-links a {
-  font-size: 9px;
-  letter-spacing: .035em;
-}
-.topbar .nav-links a span { font-size: 9px; }
-.topbar .system-status { font-size: 9px; white-space: nowrap; }
-.topbar .mobile-menu { display: none; }
-
-/* At the opening frame, the logo becomes the visual anchor. */
-.topbar.is-intro {
-  grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
-  padding-left: clamp(24px,4vw,64px);
-  padding-right: clamp(24px,4vw,64px);
-  background: rgba(9,11,16,.35);
-  border-bottom-color: transparent;
-  backdrop-filter: blur(8px);
-}
-.topbar.is-intro .wordmark {
-  grid-column: 2;
-  grid-row: 1;
-  justify-self: center;
-  transform: scale(1.24);
-  transform-origin: center;
-  gap: 14px;
-  z-index: 2;
-}
-.topbar.is-intro .brand-mark { font-size: 34px; }
-.topbar.is-intro .wordmark > span:last-child { font-size: 14px; }
-.topbar.is-intro .wordmark small { font-size: 9px; }
-.topbar.is-intro .nav-side-left {
-  grid-column: 1;
-  justify-content: flex-end;
-}
-.topbar.is-intro .nav-side-right {
-  grid-column: 3;
-  justify-content: flex-start;
-}
-.topbar.is-intro .nav-side { gap: 0; }
-.topbar.is-intro .nav-side-left .system-status { display: none; }
-.topbar.is-intro .nav-links { gap: clamp(12px,1.7vw,26px); }
-.topbar.is-intro .nav-links a {
-  font-size: 9px;
-  transition: color .25s ease, font-size .5s ease;
-}
-.topbar.is-intro .nav-links .nav-contact {
-  padding: 9px 11px;
-}
-
-/* Keep the two halves balanced around the centered wordmark. */
-@media (min-width: 1101px) {
-  .topbar.is-intro .nav-side-left { padding-right: clamp(72px,9vw,150px); }
-  .topbar.is-intro .nav-side-right { padding-left: clamp(72px,9vw,150px); }
-}
-
-/* The original compact header returns after the opening scroll. */
-@media (max-width: 1100px) and (min-width: 701px) {
-  .topbar { padding-left: 22px; padding-right: 22px; gap: 12px; }
-  .topbar .system-status { display: none; }
-  .topbar .nav-links { gap: 10px; }
-  .topbar .nav-links a { font-size: 8px; }
-  .topbar.is-intro .wordmark { transform: scale(1.08); }
-  .topbar.is-intro .nav-side-left { padding-right: 38px; }
-  .topbar.is-intro .nav-side-right { padding-left: 38px; }
-}
-
-@media (max-width: 700px) {
-  .topbar,
-  .topbar.is-intro {
-    display: flex;
-    justify-content: space-between;
-    height: 65px;
-    padding: 0 18px;
-    gap: 12px;
-    background: rgba(9,11,16,.96);
-    border-bottom-color: var(--line);
-    backdrop-filter: blur(12px);
-  }
-  .topbar .wordmark,
-  .topbar.is-intro .wordmark {
-    grid-column: auto;
-    grid-row: auto;
-    justify-self: auto;
-    transform: none;
-    gap: 11px;
-  }
-  .topbar .brand-mark,
-  .topbar.is-intro .brand-mark { font-size: 22px; }
-  .topbar .wordmark > span:last-child,
-  .topbar.is-intro .wordmark > span:last-child { font-size: 12px; }
-  .topbar .wordmark small,
-  .topbar.is-intro .wordmark small { font-size: 9px; }
-  .topbar .nav-side { display: contents; }
-  .topbar .system-status { display: none !important; }
-  .topbar .mobile-menu {
-    display: block;
-    margin-left: auto;
-    border: 1px solid var(--line);
-    background: var(--panel);
-    color: var(--text);
-    padding: 8px 10px;
-  }
-  .topbar .nav-links,
-  .topbar.is-intro .nav-links {
-    display: none;
-    position: absolute;
-    top: 64px;
-    left: 0;
-    right: 0;
-    padding: 14px 18px 18px;
-    background: #0b0d13;
-    border-bottom: 1px solid var(--line);
-    flex-direction: column;
-    align-items: stretch;
-    gap: 5px;
-    white-space: normal;
-  }
-  .topbar .nav-links.open {
-    display: flex;
-  }
-  .topbar .nav-links a,
-  .topbar.is-intro .nav-links a {
-    padding: 14px;
-    font-size: 10px;
-  }
-  .topbar .nav-links .nav-contact { text-align: center; }
-}
-
-
-/* Final navigation layout: preserve the original DOM and mobile menu. */
-.topbar,
-.topbar.is-intro {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.topbar .wordmark {
-  position: relative;
-  left: auto;
-  transform: none;
-  order: 0;
-  flex: 0 0 auto;
-  transition: left .65s cubic-bezier(.2,.75,.25,1),
-              transform .65s cubic-bezier(.2,.75,.25,1),
-              gap .65s ease;
-}
-.topbar .system-status { order: 1; }
-.topbar .mobile-menu { order: 3; }
-.topbar .nav-links {
-  order: 2;
-  margin-left: auto;
-  width: auto;
-  display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  gap: clamp(10px,1.35vw,22px);
-  transition: width .65s ease, gap .65s ease, transform .65s ease;
-}
-.topbar .nav-links a { white-space: nowrap; }
-
-.topbar.is-intro {
-  position: sticky;
-  padding-left: clamp(24px,3.2vw,54px);
-  padding-right: clamp(24px,3.2vw,54px);
-  background: rgba(9,11,16,.34);
-  border-bottom-color: transparent;
-  backdrop-filter: blur(8px);
-}
-.topbar.is-intro .wordmark {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%) scale(1.25);
-  transform-origin: center;
-  gap: 14px;
-  z-index: 3;
-}
-.topbar.is-intro .brand-mark { font-size: 34px; }
-.topbar.is-intro .wordmark > span:last-child { font-size: 14px; }
-.topbar.is-intro .wordmark small { font-size: 9px; }
-.topbar.is-intro .system-status { opacity: 0; pointer-events: none; }
-.topbar.is-intro .nav-links {
-  display: grid;
-  width: 100%;
-  margin-left: 0;
-  grid-template-columns: repeat(3,minmax(0,1fr)) minmax(150px,1.35fr) repeat(4,minmax(0,1fr));
-  gap: clamp(8px,1.1vw,17px);
-  align-items: center;
-}
-.topbar.is-intro .nav-links a:nth-child(-n+3) { justify-self: end; }
-.topbar.is-intro .nav-links a:nth-child(n+4) { justify-self: start; }
-.topbar.is-intro .nav-links a {
-  font-size: 9px;
-  transition: color .25s ease, font-size .45s ease, padding .45s ease;
-}
-.topbar.is-intro .nav-links .nav-contact { padding: 9px 11px; }
-
-@media (max-width: 1100px) and (min-width: 701px) {
-  .topbar.is-intro .wordmark { transform: translateX(-50%) scale(1.12); }
-  .topbar.is-intro .nav-links {
-    grid-template-columns: repeat(3,minmax(0,1fr)) minmax(100px,1.1fr) repeat(4,minmax(0,1fr));
-    gap: 6px;
-  }
-  .topbar.is-intro .nav-links a { font-size: 7px; }
-}
-
-@media (max-width: 700px) {
-  .topbar,
-  .topbar.is-intro {
-    display: flex;
-    justify-content: space-between;
-    height: 65px;
-    padding: 0 18px;
-    gap: 12px;
-    background: rgba(9,11,16,.96);
-    border-bottom-color: var(--line);
-    backdrop-filter: blur(12px);
-  }
-  .topbar .wordmark,
-  .topbar.is-intro .wordmark {
-    position: relative;
-    left: auto;
-    transform: none;
-    gap: 11px;
-  }
-  .topbar .brand-mark,
-  .topbar.is-intro .brand-mark { font-size: 22px; }
-  .topbar .wordmark > span:last-child,
-  .topbar.is-intro .wordmark > span:last-child { font-size: 12px; }
-  .topbar .wordmark small,
-  .topbar.is-intro .wordmark small { font-size: 9px; }
-  .topbar .system-status { display: none; }
-  .topbar .mobile-menu { display: block; }
-  .topbar .nav-links,
-  .topbar.is-intro .nav-links {
-    display: none;
-    position: absolute;
-    top: 64px;
-    left: 0;
-    right: 0;
-    width: auto;
-    margin: 0;
-    padding: 14px 18px 18px;
-    background: #0b0d13;
-    border-bottom: 1px solid var(--line);
-    flex-direction: column;
-    align-items: stretch;
-    gap: 5px;
-  }
-  .topbar .nav-links.open { display: flex; }
-  .topbar .nav-links a,
-  .topbar.is-intro .nav-links a {
-    justify-self: stretch;
-    padding: 14px;
-    font-size: 10px;
-  }
-  .topbar .nav-links .nav-contact { text-align: center; }
-}
-
-
-/* FIX: reserve a real centre column for the enlarged intro wordmark.
-   The nav spans the header, but no link is allowed into the logo's column. */
-@media (min-width: 701px) {
-  .topbar.is-intro {
-    position: sticky;
-    isolation: isolate;
-  }
-
-  .topbar.is-intro .wordmark {
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%) scale(1.12);
-    transform-origin: center;
-    z-index: 4;
-    white-space: nowrap;
-    pointer-events: auto;
-  }
-
-  .topbar.is-intro .nav-links {
-    position: absolute;
-    inset: 0;
-    width: auto;
-    height: 100%;
-    margin: 0;
-    padding: 0 clamp(22px, 3.2vw, 54px);
-    display: grid;
-    grid-template-columns:
-      minmax(0,1fr)
-      minmax(0,1fr)
-      minmax(0,1fr)
-      minmax(230px,1.35fr)
-      minmax(0,1fr)
-      minmax(0,1fr)
-      minmax(0,1fr)
-      minmax(0,1fr);
-    align-items: center;
-    gap: clamp(5px, .8vw, 14px);
-    z-index: 2;
-  }
-
-  .topbar.is-intro .nav-links a {
-    min-width: 0;
-    white-space: nowrap;
-    font-size: clamp(7px, .58vw, 9px);
-  }
-
-  /* First three links sit to the left of the logo. */
-  .topbar.is-intro .nav-links a:nth-child(1) { grid-column: 1; justify-self: end; }
-  .topbar.is-intro .nav-links a:nth-child(2) { grid-column: 2; justify-self: end; }
-  .topbar.is-intro .nav-links a:nth-child(3) { grid-column: 3; justify-self: end; }
-
-  /* Remaining links begin after the dedicated centre/logo column. */
-  .topbar.is-intro .nav-links a:nth-child(4) { grid-column: 5; justify-self: start; }
-  .topbar.is-intro .nav-links a:nth-child(5) { grid-column: 6; justify-self: start; }
-  .topbar.is-intro .nav-links a:nth-child(6) { grid-column: 7; justify-self: start; }
-  .topbar.is-intro .nav-links a:nth-child(7) { grid-column: 8; justify-self: start; }
-
-  .topbar.is-intro .nav-links .nav-contact {
-    padding: 9px 10px;
-  }
-}
-
-@media (max-width: 1100px) and (min-width: 701px) {
-  .topbar.is-intro .nav-links {
-    padding-left: 14px;
-    padding-right: 14px;
-    grid-template-columns:
-      minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)
-      minmax(150px,1.15fr)
-      minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);
-    gap: 3px;
-  }
-  .topbar.is-intro .wordmark {
-    transform: translate(-50%, -50%) scale(1.02);
-  }
-  .topbar.is-intro .nav-links a {
-    font-size: 7px;
-    letter-spacing: 0;
-  }
-}
-
-@media (max-width: 700px) {
-  /* Mobile keeps its compact logo and existing menu dropdown. */
-  .topbar.is-intro .wordmark {
-    position: relative;
-    left: auto;
-    top: auto;
-    transform: none;
-  }
-  .topbar.is-intro .nav-links {
-    position: absolute;
-    inset: auto 0 auto 0;
-    height: auto;
-    padding: 14px 18px 18px;
-  }
-}
-
-
-/* FINAL FIX: the center logo needs a wider exclusion zone.
-   Keep all navigation labels completely outside the logo footprint. */
-@media (min-width: 1101px) {
-  .topbar.is-intro .nav-links {
-    grid-template-columns:
-      minmax(0,1fr)
-      minmax(0,1fr)
-      minmax(0,1fr)
-      minmax(430px,2.1fr)
-      minmax(0,1fr)
-      minmax(0,1fr)
-      minmax(0,1fr)
-      minmax(0,1fr);
-    column-gap: clamp(8px, .9vw, 15px);
-  }
-
-  .topbar.is-intro .wordmark {
-    transform: translate(-50%, -50%) scale(1.08);
-  }
-}
-
-@media (max-width: 1100px) and (min-width: 701px) {
-  .topbar.is-intro .nav-links {
-    grid-template-columns:
-      minmax(0,1fr)
-      minmax(0,1fr)
-      minmax(0,1fr)
-      minmax(300px,1.8fr)
-      minmax(0,1fr)
-      minmax(0,1fr)
-      minmax(0,1fr)
-      minmax(0,1fr);
-  }
-}
-
-
-/* Bilingual name treatment */
+/* Navigation layout
+   Desktop: centred link groups with a clear identity lane and matching side margins.
+   Tablet/mobile: use the existing menu button. */
 .wordmark-name {
   display: block;
   white-space: nowrap;
@@ -1674,12 +1243,252 @@ header, main, footer {
   letter-spacing: .08em;
   vertical-align: 1px;
 }
-.topbar.is-intro .wordmark-name .chinese-name {
-  font-size: .88em;
+
+@media (min-width: 1201px) {
+  .topbar.is-intro {
+    position: sticky;
+    display: block;
+    height: 104px;
+    padding: 0 clamp(32px, 4.5vw, 84px);
+    background: rgba(9,11,16,.35);
+    border-bottom-color: transparent;
+    backdrop-filter: blur(8px);
+  }
+
+  .topbar.is-intro .wordmark {
+    position: absolute;
+    left: 50%;
+    top: 8px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    width: max-content;
+    max-width: 280px;
+    transform: translateX(-50%);
+    text-align: center;
+  }
+
+  .topbar.is-intro .brand-mark {
+    display: block;
+    font-size: 31px;
+    line-height: 1;
+  }
+
+  .topbar.is-intro .wordmark-name {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    font-size: 12px;
+    line-height: 1.2;
+    letter-spacing: .1em;
+  }
+
+  .topbar.is-intro .wordmark-name .chinese-name {
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.2;
+  }
+
+  .topbar.is-intro .wordmark small {
+    margin-top: 2px;
+    font-size: 8px;
+    line-height: 1.2;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .topbar.is-intro .system-status {
+    position: absolute;
+    left: clamp(32px, 4.5vw, 84px);
+    top: 16px;
+    font-size: 9px;
+    white-space: nowrap;
+  }
+
+  .topbar.is-intro .mobile-menu {
+    display: none;
+  }
+
+  .topbar.is-intro .nav-links {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    bottom: auto;
+    width: min(100% - 2 * clamp(32px, 4.5vw, 84px), 1580px);
+    margin: 0;
+    padding: 0;
+    transform: translate(-50%, -50%);
+    display: grid;
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr))
+      minmax(270px, 1.25fr)
+      repeat(3, minmax(0, 1fr))
+      auto;
+    align-items: center;
+    justify-items: center;
+    column-gap: clamp(8px, 1vw, 18px);
+    row-gap: 0;
+  }
+
+  .topbar.is-intro .nav-links a {
+    padding: 10px 4px;
+    font-size: 10px;
+    line-height: 1.2;
+    letter-spacing: .045em;
+    white-space: nowrap;
+  }
+
+  .topbar.is-intro .nav-links a:nth-child(1) { grid-column: 1; }
+  .topbar.is-intro .nav-links a:nth-child(2) { grid-column: 2; }
+  .topbar.is-intro .nav-links a:nth-child(3) { grid-column: 3; }
+  .topbar.is-intro .nav-links a:nth-child(4) { grid-column: 5; }
+  .topbar.is-intro .nav-links a:nth-child(5) { grid-column: 6; }
+  .topbar.is-intro .nav-links a:nth-child(6) { grid-column: 7; }
+
+  .topbar.is-intro .nav-links a:nth-child(7) {
+    grid-column: 8;
+    justify-self: end;
+  }
+
+  .topbar.is-intro .nav-links a span {
+    margin-left: 5px;
+    font-size: 9px;
+  }
+
+  .topbar.is-intro .nav-links .nav-contact {
+    padding: 9px 12px;
+    border: 1px solid #414a2a;
+    background: transparent;
+    color: var(--lime);
+  }
 }
-@media (max-width: 700px) {
-  .wordmark-name .chinese-name {
+
+@media (max-width: 1200px) {
+  .topbar,
+  .topbar.is-intro {
+    position: sticky;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 76px;
+    padding: 0 22px;
+    gap: 16px;
+    background: rgba(9,11,16,.96);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(12px);
+  }
+
+  .topbar .wordmark,
+  .topbar.is-intro .wordmark {
+    position: relative;
+    top: auto;
+    left: auto;
+    z-index: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 11px;
+    width: auto;
+    max-width: none;
+    transform: none;
+    text-align: left;
+  }
+
+  .topbar .brand-mark,
+  .topbar.is-intro .brand-mark {
+    font-size: 22px;
+  }
+
+  .topbar .wordmark-name,
+  .topbar.is-intro .wordmark-name {
+    display: block;
+    font-size: 12px;
+    line-height: 1.2;
+  }
+
+  .topbar .wordmark-name .chinese-name,
+  .topbar.is-intro .wordmark-name .chinese-name {
     margin-left: 5px;
     font-size: .9em;
+  }
+
+  .topbar .wordmark small,
+  .topbar.is-intro .wordmark small {
+    display: block;
+    margin-top: 4px;
+    font-size: 8px;
+    text-align: left;
+  }
+
+  .topbar .system-status,
+  .topbar.is-intro .system-status {
+    display: none;
+  }
+
+  .topbar .mobile-menu,
+  .topbar.is-intro .mobile-menu {
+    display: block;
+    margin-left: auto;
+    padding: 8px 10px;
+    border: 1px solid var(--line);
+    background: var(--panel);
+    color: var(--text);
+  }
+
+  .topbar .nav-links,
+  .topbar.is-intro .nav-links {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    bottom: auto;
+    left: 0;
+    z-index: 30;
+    display: none;
+    width: auto;
+    margin: 0;
+    padding: 14px 18px 18px;
+    transform: none;
+    background: #0b0d13;
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+  }
+
+  .topbar .nav-links.open,
+  .topbar.is-intro .nav-links.open {
+    display: flex;
+  }
+
+  .topbar .nav-links a,
+  .topbar.is-intro .nav-links a {
+    display: block;
+    padding: 13px 14px;
+    font-size: 10px;
+    text-align: left;
+    white-space: normal;
+  }
+
+  .topbar .nav-links .nav-contact,
+  .topbar.is-intro .nav-links .nav-contact {
+    text-align: center;
+  }
+}
+
+@media (max-width: 700px) {
+  .topbar,
+  .topbar.is-intro {
+    height: 65px;
+    padding: 0 18px;
+  }
+
+  .topbar .wordmark small,
+  .topbar.is-intro .wordmark small {
+    font-size: 7px;
   }
 }
