@@ -1,6 +1,6 @@
 const projects = {
   greenplan: {
-    id: '01',
+    id: '06',
     name: 'SG Green Plan — Energy Reset',
     type: 'SCHOOL PROJECT / GRAPHIC DESIGN CAMPAIGN',
     tagline: 'Powering Singapore forward with cleaner energy.',
@@ -27,16 +27,75 @@ const projects = {
       { src: 'assets/sg-green-poster-2.png', alt: 'SG Green Plan sustainable tomorrow poster variation' }
     ]
   },
-  rphelper: {
-    id: '02', name: 'RP-Helper', type: 'PRODUCT CONCEPT / INTERACTION DESIGN',
-    tagline: 'A simpler way to get things done.',
-    desc: 'RP-Helper explores how a student-focused tool could bring useful tasks and information together. The interface is organised to help users find what they need without digging through too many screens.',
-    outcome: 'The concept uses clear navigation, focused task flows and feedback to show users what happens after each action.',
-    tags: ['Interaction design', 'Design system', 'Usability'],
-    screens: ['Overview', 'Task flow', 'Confirmation'], color: 'violet', glyph: '◈'
+  rphelpert: {
+    id: '05',
+    name: 'RP Helpert',
+    type: 'TEAM PROJECT / C240 AI ESSENTIALS & INNOVATIONS',
+    tagline: 'A more direct way to find answers about Republic Polytechnic.',
+    desc: 'RP Helpert is a web-based FAQ chatbot developed to help prospective students, current students and visitors find common information about Republic Polytechnic. Instead of searching across multiple webpages, users can choose a topic or ask a question in everyday language and receive a response through a conversational interface.',
+    outcome: 'The chatbot acts as a convenient first point of reference for general enquiries. It complements the official RP website rather than replacing it, and directs users to official resources when they need more detail. The project combines a responsive website, a Botpress chatbot, a curated FAQ knowledge base, testing records and a project presentation.',
+    tags: ['Solution Lead', 'Botpress', 'HTML / CSS / JavaScript', 'Responsive web design', 'Chatbot integration', 'Team project'],
+    screens: [
+      'Open the RP Helpert website and launch the chatbot',
+      'Choose a topic such as Admissions, Courses or Campus Facilities',
+      'Select Ask AI and enter a question in everyday language',
+      'Receive an answer based on the FAQ knowledge base',
+      'Follow official RP resources when more detail is needed'
+    ],
+    color: 'violet',
+    glyph: 'RH',
+    media: [
+      { src: 'assets/rp-helpert-chat-welcome.webp', alt: 'RP Helpert welcome message and Ask AI option' },
+      { src: 'assets/rp-helpert-chat-start.webp', alt: 'RP Helpert Ask AI conversation starting screen' },
+      { src: 'assets/rp-helpert-chat-menu.webp', alt: 'RP Helpert topic menu with Admissions, Courses, Fees, Scholarships, Campus Facilities, Student Life, Contact and Ask AI' },
+      { src: 'assets/rp-helpert-chat-answer.webp', alt: 'RP Helpert answering a question about finding room W65R' },
+      { src: 'assets/rp-helpert-final-logo.webp', alt: 'Final RP Helpert logo featuring the blue robot mascot' },
+      { src: 'assets/rp-helpert-brochure.jpg', alt: 'RP Helpert promotional brochure' }
+    ],
+    videos: [
+      { src: 'assets/rp-helpert-demo-1.mp4', title: 'RP Helpert website and chatbot demo 1' },
+      { src: 'assets/rp-helpert-demo-2.mp4', title: 'RP Helpert website and chatbot demo 2' },
+      { src: 'assets/rp-helpert-phone-demo.mp4', title: 'RP Helpert mobile phone demo' },
+      { src: 'assets/rp-helpert-synthesia.mp4', title: 'RP Helpert Synthesia AI presentation' }
+    ],
+    details: {
+      role: 'Solution Lead',
+      roleIntro: 'According to the project report, my main contributions were developing the website, integrating the Botpress chatbot, implementing responsive design, designing the user interface, creating the Synthesia AI presentation video, and assisting with technical implementation and debugging.',
+      contributions: [
+        { title: 'Website and user interface', text: 'Developed the RP Helpert website and worked on the interface and responsive layout using HTML, CSS and JavaScript.' },
+        { title: 'Botpress integration', text: 'Integrated the Botpress FAQ chatbot into the website and worked on the connection between the site and the chat experience.' },
+        { title: 'Synthesia presentation', text: 'Created the Synthesia AI presentation video to introduce RP Helpert and demonstrate the project.' },
+        { title: 'Technical implementation and debugging', text: 'Helped resolve integration issues through testing, debugging and feedback from teammates.' }
+      ],
+      features: [
+        'Conversational question-and-answer interface: users can ask questions in natural language.',
+        'FAQ knowledge base: responses are based on curated information about Republic Polytechnic.',
+        'Topic menu: Admissions, Courses, Fees, Scholarships, Campus Facilities, Student Life and Contact.',
+        'Ask AI option: users can switch from browsing topics to asking a question directly.',
+        'Guidance to official resources: the chatbot can direct users to relevant RP webpages for more information.'
+      ],
+      stack: ['HTML', 'CSS', 'JavaScript', 'Botpress', 'GitHub', 'Bootstrap', 'AOS', 'Synthesia', 'Adobe Express'],
+      testing: 'The team documented 19 chatbot test cases and 10 website checks. Chatbot tests covered repeated greetings, emoji and random characters, mixed-language prompts, long messages, multiple questions, continuous questioning, rapid-fire messages, browser refresh, multi-session use, idle sessions, network interruption, case sensitivity, whitespace and file uploads. Website checks covered page loading, navigation, chatbot visibility, responsiveness, buttons, media, cross-browser compatibility, performance, refresh and mobile use.',
+      limitations: [
+        'During a network interruption, the chatbot conversation history disappeared.',
+        'The chatbot does not support file uploads.'
+      ],
+      team: [
+        { name: 'Ally', role: 'Communications Lead — promotional materials, presentation slides, report documentation and branding.' },
+        { name: 'Dylan', role: 'Data Lead — preparing, organising and maintaining the chatbot knowledge base.' },
+        { name: 'Wei Han', role: 'Solution Lead — website development, Botpress integration, responsive design, UI, Synthesia presentation and debugging.' },
+        { name: 'Joshua', role: 'Team Leader / QA Lead — coordination, project planning, chatbot testing and verifying improvements.' }
+      ],
+      resources: [
+        { label: 'LIVE WEBSITE', title: 'Open RP Helpert', url: 'https://z1stea.github.io/C240_FA_Team-6/' },
+        { label: 'CHATBOT PREVIEW', title: 'Try Ask AI', url: 'https://cdn.botpress.cloud/webchat/v3.6/shareable.html?configUrl=https://files.bpcontent.cloud/2026/07/10/09/20260710091645-E86U63BJ.json' },
+        { label: 'TEAM SOURCE CODE', title: 'View GitHub repository', url: 'https://github.com/Z1STEA/C240_FA_Team-6' },
+        { label: 'SYNTHESIA AI VIDEO', title: 'Watch presentation', url: 'https://share.synthesia.io/ba378d6b-2fa9-4133-b4dd-d3bb4ca9253b' }
+      ]
+    }
   },
   lab: {
-    id: '03',
+    id: '04',
     name: 'RP Online Enrolment Redesign',
     type: 'PERSONAL PROJECT / UI/UX DESIGN',
     tagline: 'Exploring a clearer online enrolment experience.',
@@ -56,7 +115,7 @@ const projects = {
     ]
   },
   billsplitz: {
-    id: '04', name: 'Billsplitz', type: 'PERSONAL PROJECT / WEB APPLICATION',
+    id: '03', name: 'Billsplitz', type: 'PERSONAL PROJECT / WEB APPLICATION',
     repository: 'https://github.com/Z1STEA/BillSplitz',
     tagline: 'Good food. Easy splits.',
     desc: 'Billsplitz is a personal web application designed to make splitting restaurant bills easier. It supports both equal splitting and splitting by person, so each diner can pay according to what they ordered.',
@@ -72,7 +131,7 @@ const projects = {
   },
 
   phonepad: {
-    id: '05',
+    id: '02',
     name: 'PhonePad',
     type: 'HANDS-ON INNOVATION / TEAM PRODUCT DESIGN',
     tagline: 'Build better study habits by making distractions harder to reach, not impossible to access.',
@@ -103,7 +162,7 @@ const projects = {
     video: 'assets/phonepad-demo.mp4'
   },
   ezgit: {
-    id: '06',
+    id: '01',
     name: 'EZGit',
     repository: 'https://github.com/Z1STEA/EZgit',
     type: 'COLLABORATIVE PROJECT / DEVELOPER TOOL',
@@ -211,6 +270,75 @@ function openProject(key) {
     ).join('');
   }
 
+  // Additional project-specific content. Only RP Helpert uses these detailed sections.
+  const projectDetails = $('#modalProjectDetails');
+  if (projectDetails) {
+    const details = project.details;
+    if (details) {
+      const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, char => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[char]));
+      const contributionCards = (details.contributions || []).map(item => `
+        <article class="rp-contribution-card">
+          <h4>${escapeHTML(item.title)}</h4>
+          <p>${escapeHTML(item.text)}</p>
+        </article>`).join('');
+      const featureList = (details.features || []).map(item => `<li>${escapeHTML(item)}</li>`).join('');
+      const stackTags = (details.stack || []).map(item => `<span>${escapeHTML(item)}</span>`).join('');
+      const limitationList = (details.limitations || []).map(item => `<li>${escapeHTML(item)}</li>`).join('');
+      const teamRows = (details.team || []).map(item => `
+        <div class="rp-team-row"><b>${escapeHTML(item.name)}</b><span>${escapeHTML(item.role)}</span></div>`).join('');
+      const resourceCards = (details.resources || []).map(item => `
+        <a class="rp-resource-link" href="${escapeHTML(item.url)}" target="_blank" rel="noopener noreferrer">
+          <small>${escapeHTML(item.label)}</small>
+          <strong>${escapeHTML(item.title)} <span aria-hidden="true">↗</span></strong>
+        </a>`).join('');
+
+      projectDetails.innerHTML = `
+        <section class="rp-detail-section">
+          <span class="mono">MY ROLE / CONTRIBUTIONS</span>
+          <div class="rp-role-heading"><h3>${escapeHTML(details.role)}</h3><span>TEAM PROJECT</span></div>
+          <p class="rp-detail-intro">${escapeHTML(details.roleIntro)}</p>
+          <div class="rp-contribution-grid">${contributionCards}</div>
+        </section>
+        <section class="rp-detail-section">
+          <span class="mono">WHAT THE CHATBOT DOES</span>
+          <h3>Quick access to common RP information.</h3>
+          <ul class="rp-detail-list">${featureList}</ul>
+        </section>
+        <section class="rp-detail-section">
+          <span class="mono">TOOLS &amp; TECHNOLOGIES</span>
+          <div class="rp-stack-list">${stackTags}</div>
+        </section>
+        <section class="rp-detail-section">
+          <span class="mono">TESTING &amp; FINDINGS</span>
+          <div class="rp-testing-summary">
+            <div class="rp-testing-stats">
+              <div><strong>19</strong><small>CHATBOT TEST CASES</small></div>
+              <div><strong>10</strong><small>WEBSITE CHECKS</small></div>
+            </div>
+            <p>${escapeHTML(details.testing)}</p>
+          </div>
+          <div class="rp-known-limitations">
+            <b>LIMITATIONS IDENTIFIED</b>
+            <ul>${limitationList}</ul>
+          </div>
+        </section>
+        <section class="rp-detail-section">
+          <span class="mono">PROJECT TEAM / ROLE BREAKDOWN</span>
+          <div class="rp-team-list">${teamRows}</div>
+        </section>
+        <section class="rp-detail-section">
+          <span class="mono">OPEN THE PROJECT</span>
+          <div class="rp-resource-grid">${resourceCards}</div>
+        </section>`;
+      projectDetails.hidden = false;
+    } else {
+      projectDetails.innerHTML = '';
+      projectDetails.hidden = true;
+    }
+  }
+
   let repositoryLink = $('#modalRepositoryLink');
 
   if (project.repository) {
@@ -288,6 +416,26 @@ function openProject(key) {
       : '<p class="modal-gallery-empty">Project images will be added as the case study develops.</p>';
 
     modalGallery.hidden = false;
+  }
+
+  // RP Helpert includes several demonstration videos, shown in their own responsive row.
+  const modalVideoGallery = $('#modalVideoGallery');
+  if (modalVideoGallery) {
+    const videos = project.videos || [];
+    modalVideoGallery.innerHTML = videos.length ? `
+      <section class="rp-detail-section rp-video-section">
+        <span class="mono">DEMO VIDEOS / PRESENTATION</span>
+        <div class="rp-video-grid">${videos.map(video => `
+          <figure class="rp-video-card">
+            <video controls preload="none" playsinline>
+              <source src="${video.src}" type="video/mp4">
+              Your browser does not support the video element.
+            </video>
+            <figcaption>${video.title}</figcaption>
+          </figure>`).join('')}
+        </div>
+      </section>` : '';
+    modalVideoGallery.hidden = !videos.length;
   }
 
   backdrop.hidden = false;
