@@ -1548,3 +1548,99 @@ header, main, footer {
   .rp-detail-section h3 { font-size: 21px; }
 }
 
+
+
+/* HackerRank certificates in the About section. */
+.certification-block {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #292d37;
+}
+.certification-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+.certification-heading .mono {
+  color: var(--lime);
+  font-size: 10px;
+}
+.certification-heading p {
+  margin: 0;
+  color: #858a96;
+  font: 8px var(--mono);
+  white-space: nowrap;
+}
+.certification-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 13px;
+}
+.certification-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #303540;
+  background: #11141b;
+  transition: border-color .2s, transform .2s;
+}
+.certification-card:hover,
+.certification-card:focus-visible {
+  border-color: var(--lime);
+  transform: translateY(-2px);
+  outline: none;
+}
+.certification-preview {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.314;
+  overflow: hidden;
+  background: #fff;
+}
+.certification-preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.certification-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+  padding: 10px 9px;
+}
+.certification-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+}
+.certification-copy strong {
+  color: #f1f0e9;
+  font-size: 11px;
+  line-height: 1.25;
+}
+.certification-copy small {
+  color: #858d9a;
+  font: 7px var(--mono);
+  line-height: 1.4;
+}
+.certification-open {
+  flex-shrink: 0;
+  color: var(--lime);
+  font: 8px var(--mono);
+  white-space: nowrap;
+}
+@media (max-width: 700px) {
+  .certification-heading { align-items: flex-start; flex-direction: column; gap: 6px; }
+  .certification-grid { grid-template-columns: 1fr; gap: 12px; }
+  .certification-info { padding: 12px; }
+  .certification-copy strong { font-size: 13px; }
+  .certification-copy small { font-size: 8px; }
+  .certification-open { font-size: 9px; }
+}
